@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>D.R.E.A.M.S. — Matthew Hong</title>
-<meta name="description" content="A fully autonomous unmanned surface vehicle designed, built and field-tested in one semester at St Katharine Docks, London. Mechanical design, embedded firmware and sensor integration on a GBP 100 budget. Now in its third version, built by a team of five.">
+<meta name="description" content="An autonomous survey boat I co-founded at Northeastern. V1 was designed, built and water-tested in one semester at St Katharine Docks, London, on a GBP 100 budget. V3 is in build with a team of five, with aluminum bridge trusses and a winch mount I designed and checked with FEA.">
 <meta name="author" content="Matthew Hong">
 <meta name="theme-color" content="#faf7f1">
 <link rel="canonical" href="https://matthewhong29.github.io/dreams.html">
@@ -12,12 +12,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Matthew Hong — Engineering Portfolio">
 <meta property="og:title" content="D.R.E.A.M.S. Autonomous Survey Vessel — Matthew Hong">
-<meta property="og:description" content="A fully autonomous unmanned surface vehicle designed, built and field-tested in one semester at St Katharine Docks, London. Mechanical design, embedded firmware and sensor integration on a GBP 100 budget. Now in its third version, built by a team of five.">
+<meta property="og:description" content="An autonomous survey boat I co-founded at Northeastern. V1 was designed, built and water-tested in one semester at St Katharine Docks, London, on a GBP 100 budget. V3 is in build with a team of five, with aluminum bridge trusses and a winch mount I designed and checked with FEA.">
 <meta property="og:url" content="https://matthewhong29.github.io/dreams.html">
 <meta property="og:image" content="https://matthewhong29.github.io/images/dreams-st-katharine-docks.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="D.R.E.A.M.S. Autonomous Survey Vessel — Matthew Hong">
-<meta name="twitter:description" content="A fully autonomous unmanned surface vehicle designed, built and field-tested in one semester at St Katharine Docks, London. Mechanical design, embedded firmware and sensor integration on a GBP 100 budget.">
+<meta name="twitter:description" content="An autonomous survey boat I co-founded at Northeastern: V1 built and water-tested in one semester in London on a GBP 100 budget, and V3 in build with a team of five, with aluminum bridge trusses and a winch mount I designed and checked with FEA.">
 <meta name="twitter:image" content="https://matthewhong29.github.io/images/dreams-st-katharine-docks.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -141,6 +141,67 @@ section.proj-section:last-child{border-bottom:none}
 .v3-figure{margin:1.5rem 0 0}
 .v3-figure img{display:block;width:100%;height:auto}
 .v3-figure figcaption{font-family:var(--mono);font-size:0.68rem;letter-spacing:0.08em;color:var(--white-dim);margin-top:0.5rem}
+.section-intro{font-size:0.95rem;color:var(--white-dim);line-height:1.85;max-width:760px}
+.section-intro p+p{margin-top:1rem}
+.section-intro strong{color:var(--white);font-weight:500}
+.section-intro a,.work-body a,.gen-card a,.partner-card a,.overview-body a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--border-accent)}
+.sub-kicker{font-family:var(--mono);font-size:0.72rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin:3rem 0 0;display:block}
+
+/* GENERATIONS */
+.gen-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:1.5rem}
+.gen-card{background:var(--navy-2);border:1px solid var(--border);border-radius:4px;padding:1.5rem;display:flex;flex-direction:column;gap:0.55rem}
+.gen-card.now{border-color:var(--border-accent)}
+.gen-top{display:flex;justify-content:space-between;align-items:center;gap:0.75rem}
+.gen-ver{font-family:var(--serif);font-size:2.1rem;color:var(--accent);line-height:1}
+.gen-status{font-family:var(--mono);font-size:0.62rem;letter-spacing:0.1em;text-transform:uppercase;padding:0.2rem 0.55rem;border-radius:2px;border:1px solid var(--border-accent);color:var(--accent);background:var(--accent-dim2)}
+.gen-status.done{border-color:rgba(79,107,63,0.35);color:#3f5c31;background:rgba(79,107,63,0.14)}
+.gen-when{font-family:var(--mono);font-size:0.68rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--white-dimmer)}
+.gen-title{font-size:1rem;font-weight:500;color:var(--white)}
+.gen-card p{font-size:0.84rem;color:var(--white-dim);line-height:1.75}
+.gen-card p strong{color:var(--white);font-weight:500}
+.v2-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:1.5rem;border-radius:4px;overflow:hidden;max-width:620px}
+.v2-strip img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.strip-caption{font-family:var(--mono);font-size:0.68rem;letter-spacing:0.04em;line-height:1.7;color:var(--white-dim);margin-top:0.6rem;max-width:620px}
+.inline-links{display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.5rem}
+.inline-links a{font-size:0.74rem;padding:0.7rem 1.25rem}
+
+/* FIGURES */
+.fig-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;margin-top:1.5rem;align-items:start}
+.fig-grid.three{grid-template-columns:repeat(3,1fr)}
+.fig{margin:0;background:#fff;border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.fig.full{grid-column:1/-1}
+.fig img{display:block;width:100%;height:auto}
+.fig.crop img{aspect-ratio:4/3;object-fit:cover}
+.fig figcaption{font-family:var(--mono);font-size:0.66rem;letter-spacing:0.03em;line-height:1.65;color:var(--white-dim);padding:0.7rem 0.9rem;border-top:1px solid var(--border);background:var(--navy-2)}
+
+/* MY STRUCTURAL WORK */
+.work-block{margin-top:3.5rem;padding-top:2.75rem;border-top:1px dashed var(--border)}
+.work-kicker{font-family:var(--mono);font-size:0.68rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:0.35rem}
+.work-title{font-family:var(--serif);font-weight:400;font-size:clamp(1.35rem,2vw,1.7rem);color:var(--white);line-height:1.2}
+.num-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden;margin:1.25rem 0 1.5rem}
+.num-row div{background:var(--navy-2);padding:0.95rem 0.75rem;text-align:center}
+.num-row b{display:block;font-family:var(--serif);font-weight:400;font-size:1.5rem;color:var(--accent);line-height:1.1}
+.num-row span{display:block;font-family:var(--mono);font-size:0.62rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--white-dimmer);margin-top:0.35rem;line-height:1.4}
+.work-body{font-size:0.92rem;color:var(--white-dim);line-height:1.85;max-width:780px}
+.work-body p+p{margin-top:1rem}
+.work-body strong{color:var(--white);font-weight:500}
+
+/* MILESTONES */
+.milestones{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden;margin-top:1.25rem}
+.milestones li{background:var(--navy-2);padding:1rem 1rem 1.1rem}
+.ms-status{display:block;font-family:var(--mono);font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--white-dimmer);margin-bottom:0.35rem}
+.ms-status.done{color:#3f5c31}
+.ms-status.active{color:var(--accent)}
+.ms-name{display:block;font-size:0.86rem;font-weight:500;color:var(--white)}
+.ms-desc{display:block;font-size:0.76rem;color:var(--white-dimmer);line-height:1.6;margin-top:0.3rem}
+.ms-note{font-family:var(--mono);font-size:0.66rem;letter-spacing:0.04em;color:var(--white-dimmer);margin-top:0.6rem}
+
+/* PARTNERS */
+.partner-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.5rem}
+.partner-card{background:var(--navy-2);border:1px solid var(--border);border-radius:4px;padding:1.25rem 1.4rem}
+.partner-kind{display:block;font-family:var(--mono);font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:0.35rem}
+.partner-name{display:block;font-size:0.95rem;font-weight:500;color:var(--white);margin-bottom:0.35rem}
+.partner-card p{font-size:0.83rem;color:var(--white-dim);line-height:1.7}
 
 /* BTN */
 .btn-primary{display:inline-block;background:var(--accent);color:var(--navy);font-family:var(--sans);font-weight:600;font-size:0.82rem;letter-spacing:0.08em;text-transform:uppercase;padding:0.85rem 2rem;text-decoration:none;border-radius:2px;transition:opacity 0.2s,transform 0.2s}
@@ -174,6 +235,11 @@ footer{background:var(--navy);border-top:1px solid var(--border);padding:2rem 4r
   .video-grid{grid-template-columns:1fr;gap:1.75rem}
   .video-frame{max-width:420px}
   .gallery-caption{padding:0.5rem 0.6rem;font-size:0.6rem}
+  .gen-grid{grid-template-columns:1fr}
+  .fig-grid,.fig-grid.three{grid-template-columns:1fr}
+  .num-row{grid-template-columns:repeat(2,1fr)}
+  .milestones{grid-template-columns:1fr}
+  .partner-grid{grid-template-columns:1fr}
   footer{flex-direction:column;gap:0.5rem;padding:1.5rem}
 }
 body::before{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;background-image:radial-gradient(circle at 1px 1px,rgba(43,38,32,0.035) 1px,transparent 0);background-size:3px 3px}
@@ -237,16 +303,18 @@ body.nav-open nav{background:var(--navy)}
       <span>D.R.E.A.M.S.</span>
     </div>
     <h1 class="proj-title">D.R.E.A.M.S.<br><em>USV Project</em></h1>
-    <p class="proj-tagline">Data Recovery for Environmental And Marine Surveillance — a fully autonomous unmanned surface vehicle built with fellow co-founder Kyle Tran in one semester on a £100 budget, and now in its third version.</p>
+    <p class="proj-tagline">Data Recovery for Environmental And Marine Surveillance — an autonomous survey boat I co-founded with Kyle Tran. We built and water-tested V1 in one semester on a £100 budget; V3, a ground-up redesign, is now in build with a team of five.</p>
     <div class="proj-badges">
       <span class="badge">Autonomous USV</span>
       <span class="badge">Northeastern University</span>
       <span class="badge">London Scholar Program</span>
       <span class="badge">2026–Present</span>
-      <span class="badge">In Progress · Water Tested</span>
+      <span class="badge">Sponsored by PCBWay</span>
+      <span class="badge">V3 In Build · V1 Water Tested</span>
     </div>
     <div class="proj-hero-links">
       <a href="https://ka1e27.github.io/dreams/" target="_blank" rel="noopener" class="btn-primary">Official project site ↗</a>
+      <a href="#structure" class="btn-outline">My V3 structural work ↓</a>
     </div>
   </div>
 </div>
@@ -255,10 +323,10 @@ body.nav-open nav{background:var(--navy)}
 
   <!-- STATS BAR -->
   <div class="stats-bar fade-up">
-    <div class="stat-cell"><span class="num">£100</span><span class="lbl">Total Budget</span></div>
-    <div class="stat-cell"><span class="num">1</span><span class="lbl">Semester to Build</span></div>
+    <div class="stat-cell"><span class="num">£100</span><span class="lbl">V1 Budget</span></div>
+    <div class="stat-cell"><span class="num">1</span><span class="lbl">Semester to Build V1</span></div>
     <div class="stat-cell"><span class="num">1km</span><span class="lbl">Wireless Range</span></div>
-    <div class="stat-cell"><span class="num">6+</span><span class="lbl">Safety Systems</span></div>
+    <div class="stat-cell"><span class="num">3</span><span class="lbl">Generations</span></div>
   </div>
 
   <!-- FIELD TEST VIDEO -->
@@ -293,31 +361,31 @@ body.nav-open nav{background:var(--navy)}
     <span class="section-label">02 — Overview</span>
     <div class="overview-grid">
       <div class="overview-body">
-        <p>D.R.E.A.M.S. is a fully autonomous unmanned surface vehicle developed to collect environmental data in degraded aquatic ecosystems. The project was conceived, designed, fabricated, and water-tested within a single semester by <strong>Kyle Tran</strong> and me, its two co-founders, as a first-year engineering project at Northeastern University's London Scholar Program. The team has since grown to five for V3: Nolan Ting and Caleb Kong, both mechanical engineering students, joined us in fall 2026, and Logan Chen runs our marketing.</p>
-        <p>The vessel autonomously navigates to GPS waypoints, lowers a sensor pod on a winch, takes <strong>depth-profiled water readings</strong> every 1m as it descends, confirms bottom contact via a spring-loaded mechanical switch, samples, then raises the pod and moves to the next waypoint. All data is relayed to shore via radio and logged to CSV.</p>
-        <p>Every component — from the 3D-printed motor housings and structural reinforcement plates to the sensor pod enclosure and propulsion mounts — was <strong>designed in CAD and fabricated in-house</strong> using the program's makerspace. The entire system was built and tested within a £100 budget.</p>
+        <p>D.R.E.A.M.S. is an autonomous survey boat for collecting environmental data in small and degraded bodies of water. <strong>Kyle Tran</strong> and I, its two co-founders, conceived, designed, built and water-tested the first version within a single semester as a first-year engineering project at Northeastern University's London Scholar Program, then showed it at the inaugural <strong>Creators' Showcase</strong> at Northeastern University London. V2, a summer prototype whose hull and electronics Kyle built, followed. The team is now five: Nolan Ting and Caleb Kong, both mechanical engineering students, joined us in fall 2026, and Logan Chen runs our marketing. Together we're building V3, and PCBWay sponsors its circuit boards.</p>
+        <p>V1 navigated autonomously to GPS waypoints, lowered a sensor pod on a winch, took <strong>depth-profiled water readings</strong> every 1m as it descended, confirmed bottom contact with a spring-loaded mechanical switch, sampled, then raised the pod and moved to the next waypoint. All data was relayed to shore by radio and logged to CSV.</p>
+        <p>I built V1's hull and co-led its mechanical and structural design. Every component, from the 3D-printed hull sections and motor housings to the structural reinforcement plates, sensor pod enclosure and propulsion mounts, was <strong>designed in CAD and fabricated in-house</strong> in the program's makerspace, and the entire system was built and tested within a £100 budget. On V3 I designed the <strong>aluminum structure inside the printed bridge</strong>, the trusses, their bolted joints and the winch mount, and checked it with finite element analysis (<a href="#structure">see it below ↓</a>).</p>
       </div>
       <div class="overview-meta">
         <div class="meta-card">
           <div class="meta-card-title">Project Details</div>
           <ul class="meta-list">
-            <li>Northeastern University, London</li>
-            <li>Spring Semester 2025–2026</li>
+            <li>Northeastern University (V1 built in London)</li>
+            <li>V1 spring 2026 · V2 summer 2026 · V3 fall 2026–now</li>
             <li>Co-founded with <a href="https://ka1e27.github.io/Portfolio/" target="_blank" rel="noopener">Kyle Tran ↗</a></li>
             <li>Team of five since fall 2026</li>
-            <li>£100 budget</li>
-            <li>Water tested at St Katharine Docks</li>
+            <li>Circuit boards sponsored by PCBWay</li>
+            <li>Water tested at St Katharine Docks; shown at the Creators' Showcase</li>
           </ul>
         </div>
         <div class="meta-card">
           <div class="meta-card-title">My Role</div>
           <ul class="meta-list">
-            <li>Co-founder & mechanical design</li>
-            <li>Structural engineering & fabrication</li>
+            <li>Co-founder; co-lead of mechanical & structural design</li>
+            <li>Built V1's 3D-printed, epoxy-sealed hull</li>
+            <li>V3 bridge trusses, bolted joints & winch mount, checked with FEA</li>
             <li>CAD modeling (SolidWorks)</li>
-            <li>MicroPython firmware, co-developed with Kyle</li>
-            <li>3D printing & prototyping</li>
-            <li>External communications & planning</li>
+            <li>V1 MicroPython firmware, co-developed with Kyle</li>
+            <li>Planning, weekly updates & external communications</li>
           </ul>
         </div>
         <div class="meta-card">
@@ -335,9 +403,45 @@ body.nav-open nav{background:var(--navy)}
     </div>
   </section>
 
+  <!-- GENERATIONS -->
+  <section class="proj-section fade-up" id="generations">
+    <span class="section-label">03 — Three Generations</span>
+    <h2 class="section-title">V1 · V2 · V3: each version fixes what the last one taught us.</h2>
+    <div class="gen-grid">
+      <div class="gen-card">
+        <div class="gen-top"><span class="gen-ver">V1</span><span class="gen-status done">Complete</span></div>
+        <span class="gen-when">Spring 2026 · London</span>
+        <div class="gen-title">Proof of concept</div>
+        <p>Built in one semester on £100: a 3D-printed, epoxy-sealed catamaran with three Raspberry Pi Pico (RP2040) boards on the boat, the sensor pod and the shore station. At St Katharine Docks it navigated to GPS waypoints on its own, held a 433&nbsp;MHz radio link of about 1&nbsp;km, and winched its pod down to sample temperature, conductivity and light at the bottom. <strong>I built its hull</strong>; Kyle built the bridge, propulsion and winch.</p>
+      </div>
+      <div class="gen-card">
+        <div class="gen-top"><span class="gen-ver">V2</span><span class="gen-status">Prototype</span></div>
+        <span class="gen-when">Summer 2026</span>
+        <div class="gen-title">The prototype that taught us</div>
+        <p>V2 moved the brain to a Raspberry Pi 5 and tried stereo-camera depth with YOLOv8 obstacle detection, a live web dashboard and the project's first custom circuit board. Kyle built its hull, printed in sections and fiberglassed, and did all of its electronics. It was never fully built: bench tests exposed flaws in its motor control, power and safety design, and those lessons drove a full redesign.</p>
+      </div>
+      <div class="gen-card now">
+        <div class="gen-top"><span class="gen-ver">V3</span><span class="gen-status">In build</span></div>
+        <span class="gen-when">Fall 2026 – now</span>
+        <div class="gen-title">Built for the field</div>
+        <p>A ground-up redesign that fixes what V2 got wrong: two Raspberry Pi Pico 2 real-time controllers, CAN-bus motor control, a fused and current-monitored 10S power system with a fail-safe winch cut-off, and a new RS-485 sensor pod, with a fish-finder sonar for depth. Its goal is autonomous surface surveys of small bodies of water. <strong>I designed the structure inside its bridge</strong> (<a href="#structure">below ↓</a>).</p>
+      </div>
+    </div>
+    <div class="v2-strip">
+      <img src="images/dreams-v2-fiberglass.jpg" alt="V2: fiberglass cloth wetted out with epoxy over a 3D-printed hull section (Kyle's build)" width="480" height="600" loading="lazy">
+      <img src="images/dreams-v2-stereo.jpg" alt="V2: the stereo-camera rig tracking objects on the test bench (Kyle's build)" width="480" height="600" loading="lazy">
+      <img src="images/dreams-v2-pcb.jpg" alt="V2: KiCad layout of revision 02 of the project's first custom circuit board (Kyle's design)" width="480" height="600" loading="lazy">
+    </div>
+    <p class="strip-caption">V2, summer 2026, Kyle's build: the hull fiberglassed over a printed core, stereo-camera tracking on the bench, and revision 02 of the first custom board in KiCad. Its command center now runs in the browser as a live demo with a simulated boat.</p>
+    <div class="inline-links">
+      <a href="https://ka1e27.github.io/dreams/demo/v2-dashboard/" target="_blank" rel="noopener" class="btn-outline">Try the V2 command center ↗</a>
+      <a href="https://ka1e27.github.io/dreams/build-log.html" target="_blank" rel="noopener" class="btn-outline">Full build log ↗</a>
+    </div>
+  </section>
+
   <!-- TECHNICAL -->
   <section class="proj-section fade-up">
-    <span class="section-label">03 — Technical Breakdown</span>
+    <span class="section-label">04 — V1 Technical Breakdown</span>
     <h2 class="section-title">Systems & Engineering</h2>
     <div class="tech-grid">
       <div class="tech-card">
@@ -396,7 +500,7 @@ body.nav-open nav{background:var(--navy)}
 
   <!-- SAFETY -->
   <section class="proj-section fade-up">
-    <span class="section-label">04 — Safety Architecture</span>
+    <span class="section-label">05 — V1 Safety Architecture</span>
     <h2 class="section-title">Fault-Tolerant Systems</h2>
     <p style="font-size:0.9rem;color:var(--white-dim);max-width:650px;margin-bottom:0.5rem;">The safety architecture implements per-sensor watchdog monitoring with quality flags on every telemetry frame, fault thresholds with safe-stop on critical failures, and SAFETY_OFF overrides requiring explicit confirmation for battery and hull sensors — modeled on the fail-safe patterns used on professional maritime platforms.</p>
     <div class="safety-grid">
@@ -436,7 +540,7 @@ body.nav-open nav{background:var(--navy)}
 
   <!-- GALLERY -->
   <section class="proj-section fade-up">
-    <span class="section-label">05 — Build & Test Gallery</span>
+    <span class="section-label">06 — V1 Build & Test Gallery</span>
     <h2 class="section-title">From Makerspace to Water</h2>
     <div class="gallery">
       <div class="gallery-item wide">
@@ -495,26 +599,35 @@ body.nav-open nav{background:var(--navy)}
         <img src="images/dreams-showcase-faculty.jpg" alt="Matthew Hong and Kyle Tran presenting D.R.E.A.M.S. to Northeastern faculty and staff at the project showcase" loading="lazy">
         <div class="gallery-caption">Presenting D.R.E.A.M.S. with Kyle Tran to Northeastern faculty and staff</div>
       </div>
+      <div class="gallery-item wide">
+        <img src="images/dreams-with-omar.jpg" alt="Kyle Tran and Matthew Hong with Omar, the Northeastern University London lab technician, who is holding V1" loading="lazy" style="object-position:50% 40%">
+        <div class="gallery-caption">With Kyle and Omar, NU London's lab technician, who helped us build V1 (he's holding it)</div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/dreams-creators-showcase.jpg" alt="Visitors gathered around D.R.E.A.M.S. V1 at the inaugural Creators' Showcase, Northeastern University London" loading="lazy">
+        <div class="gallery-caption">Visitors around V1 at the inaugural Creators' Showcase, NU London</div>
+      </div>
     </div>
     <p class="gallery-hint">Click or tap any photo to view it full size.</p>
   </section>
 
   <!-- OUTCOME -->
   <section class="proj-section fade-up">
-    <span class="section-label">06 — Outcome</span>
-    <h2 class="section-title">Results & Next Steps</h2>
+    <span class="section-label">07 — V1 Outcome</span>
+    <h2 class="section-title">Results & What Came Next</h2>
     <div class="outcome-body">
-      <p>The vessel was <strong>successfully water-tested at St Katharine Docks, London</strong> — a marina adjacent to campus — following a formal access request process negotiated directly with dock management. The autonomous navigation, wireless communication, and sensor systems all performed as designed during field testing.</p>
-      <p>The project demonstrated that a capable, multi-system autonomous marine platform can be engineered and deployed by a two-person first-year team within a single semester, on a constrained budget, using only makerspace resources.</p>
+      <p>The vessel was <strong>successfully water-tested at St Katharine Docks, London</strong> — a marina adjacent to campus — following a formal access request process negotiated directly with dock management. In its test it navigated to GPS waypoints on its own, held a radio link of about 1&nbsp;km to shore, and its pod sampled temperature, conductivity and light at the bottom: the autonomous navigation, wireless communication, and sensor systems all performed as designed.</p>
+      <p>We then showed V1 at the <strong>inaugural Creators' Showcase at Northeastern University London</strong>. It wouldn't have made it onto the water without Omar, the university's lab technician, who helped us build it; we put his name on the hull to say thanks.</p>
+      <p>The project demonstrated that a capable, multi-system autonomous marine platform can be engineered and deployed by a two-person first-year team within a single semester, on a constrained budget, using only makerspace resources. Bench tests of V2 then showed what wouldn't survive the water, which is why V3 is a ground-up redesign.</p>
     </div>
   </section>
 
   <!-- V3 -->
   <section class="proj-section fade-up" id="v3">
-    <span class="section-label">07 — V3 · In Build</span>
+    <span class="section-label">08 — V3 · In Build</span>
     <h2 class="section-title">From a one-semester build to a survey platform.</h2>
-    <div class="outcome-body">
-      <p>V1 proved the idea. <strong>V3 is a ground-up redesign</strong>: a modular survey boat that labs, watershed groups and ports can send out to see what's in their water. It's being built by a team of five, PCBWay sponsors our circuit boards, and the project now has its own <a href="https://ka1e27.github.io/dreams/" target="_blank" rel="noopener" style="color:var(--accent)">official site ↗</a> with a build log and weekly updates.</p>
+    <div class="section-intro">
+      <p>V1 proved the idea, and V2's bench tests showed what wouldn't survive the water. <strong>V3 is a ground-up redesign</strong>: a modular survey boat that labs, watershed groups and ports can send out to see what's in their water. Its first job is to drive itself around small bodies of water, sample at the surface and stream geo-tagged readings to a live map. It's being built by a team of five, PCBWay sponsors our circuit boards, and the project's <a href="https://ka1e27.github.io/dreams/" target="_blank" rel="noopener">official site ↗</a> posts a build log and <a href="https://ka1e27.github.io/dreams/updates.html" target="_blank" rel="noopener">weekly updates ↗</a>.</p>
     </div>
     <figure class="v3-figure">
       <img src="images/dreams-v3-model.png" alt="The V3 SolidWorks model: two red hulls with white lids, joined by an arched bridge" width="1200" height="675" loading="lazy">
@@ -525,7 +638,8 @@ body.nav-open nav{background:var(--navy)}
         <div class="tech-card-title">My Work on V3</div>
         <div class="tech-card-body">
           <ul>
-            <li>Designed V3's hull, bridge and drive layout: twin 940&nbsp;mm hulls, each an open tub and a lid printed in one piece on a large-format printer, joined by an arched aluminum bridge with aluminum reinforcement where the loads are highest, and belt-driven outdrives</li>
+            <li><span>Designed the aluminum structure inside the printed bridge: two topology-optimized trusses, the bolted joints that tie them to the hulls, and the sensor winch's mount, all checked with FEA (<a href="#structure" style="color:var(--accent)">details below ↓</a>)</span></li>
+            <li>Designed V3's hull, bridge and drive layout: twin 940&nbsp;mm hulls, each an open tub with a removable lid, printed in one piece on a large-format printer and joined by an arched, 3D-printed bridge</li>
             <li>Sized the design with a model of its buoyancy, stability, structural loads and drag; the team's first CFD (computer flow simulation) runs came in within about 20% of it</li>
             <li>Put the boat's SolidWorks model on the project site as an interactive 3D viewer: spin it, take it apart and slice through the hulls and bridge</li>
             <li>Planning and communications, including the weekly progress updates and our talks with the Marine Science Institute in Redwood City, CA, about a program for their students</li>
@@ -536,25 +650,180 @@ body.nav-open nav{background:var(--navy)}
         <div class="tech-card-title">V3 at a Glance</div>
         <div class="tech-card-body">
           <ul>
-            <li>Twin-hull catamaran, 940&nbsp;mm long and 733&nbsp;mm wide, with the hull centers 500&nbsp;mm apart</li>
-            <li>3D-printed PLA hulls sealed with epoxy, a 6061 aluminum bridge and machined metal motor mounts</li>
-            <li>A Raspberry Pi 5 computer and two Raspberry Pi Pico 2 controllers on a custom 4-layer circuit board</li>
-            <li>Two brushless motors driving the propellers through 2:1 belts, on two 10S lithium-ion packs</li>
-            <li>A looped-blade (toroidal) propeller tuned over nearly 50 CFD runs, cutting the power it needs at a 2.5-knot cruise from about 47&nbsp;W to 26&nbsp;W</li>
-            <li>A tethered sensor pod and a fish-finder sonar for depth, with 4G telemetry to a live map and a hand-held radio override</li>
+            <li>Twin-hull catamaran, 963 × 733 × 365&nbsp;mm overall: two 940&nbsp;mm hulls with their centers 500&nbsp;mm apart</li>
+            <li>3D-printed PLA hulls sealed with epoxy, with removable lids on foam gaskets, and a printed bridge over two 6061-T6 aluminum trusses</li>
+            <li>A Raspberry Pi 5 mission computer and two Raspberry Pi Pico 2 real-time controllers on a custom 4-layer carrier board (rev F, 140 parts)</li>
+            <li>Two brushless motors on VESC controllers over CAN, each turning a 3D-printed toroidal (looped-blade) propeller through a 2:1 belt, on a fused, monitored 10S lithium-ion bus</li>
+            <li>A tethered sensor pod (ESP32-S3) for pH, dissolved oxygen, TDS, turbidity and temperature, and a fish-finder sonar for depth</li>
+            <li>u-blox M10 GPS and a BNO085 IMU for navigation, 4G telemetry to a live map, and a hand-held radio override</li>
           </ul>
         </div>
       </div>
     </div>
-    <div class="future-box">
-      <div class="future-box-title">Where It's Heading</div>
-      <div class="future-box-body">
-        V3 is being designed around real field needs, starting with two conversations: with the <strong>Charles River Watershed Association (CRWA)</strong> about collecting water-quality data for them, and with the <strong>Port of Oakland</strong> about sediment sampling. Both showed that sediment samples are still collected by sending divers down, which is shaping the long-term plan for a sample-collection arm.
-        <br><br>
-        The first data will be water temperature, depth and GPS location, from sensors factory-tested against national measurement standards (NIST-traceable). The team will test in the lab until the boat is ready, then on the water.
-        <br><br>
-        To finish V3, the team is looking for funding, a mentor in the field and fabrication partners; the <a href="https://ka1e27.github.io/dreams/partners.html" target="_blank" rel="noopener">partners page ↗</a> has the details.
+
+    <span class="sub-kicker">Team engineering on V3</span>
+    <div class="fig-grid three">
+      <figure class="fig crop">
+        <img src="images/dreams-v3-hull-cfd.jpg" alt="CFD simulation of the V3 hulls at 3.5 knots, tilted 2.5 degrees stern-down" width="1400" height="853" loading="lazy">
+        <figcaption>The team's hull CFD at 3.5 knots: about 13&nbsp;N of drag at 2.5 knots and 36&nbsp;N at 3.5, within about 20% of the design model</figcaption>
+      </figure>
+      <figure class="fig crop">
+        <img src="images/dreams-v3-drive.jpg" alt="SolidWorks model of one V3 drive: motor mount on deck, belt plate down the back of the hull, and a three-loop toroidal propeller" width="1400" height="934" loading="lazy">
+        <figcaption>The drive Caleb, Kyle and Nolan have been designing: motor on deck, a 15/30-tooth belt and a printed toroidal prop, whose power at 2.5 knots nearly 50 CFD runs cut from about 47&nbsp;W to 26&nbsp;W</figcaption>
+      </figure>
+      <figure class="fig crop">
+        <img src="images/dreams-v3-carrier-board.jpg" alt="3D render of the V3 carrier circuit board" width="900" height="675" loading="lazy">
+        <figcaption>Kyle's V3 carrier board, laid out in KiCad: 122.1 × 95.5&nbsp;mm, 4 layers, Pi 5 and two Pico 2s, CAN to the motor controllers, RS-485 to the pod</figcaption>
+      </figure>
+    </div>
+
+    <span class="sub-kicker">V3 milestones</span>
+    <ol class="milestones">
+      <li><span class="ms-status done">Done</span><span class="ms-name">Electronics designed</span><span class="ms-desc">Carrier board (rev F), V3.1 starter board and sensor-pod board (rev B), laid out and checked</span></li>
+      <li><span class="ms-status active">In progress</span><span class="ms-name">Hull &amp; structure in CAD</span><span class="ms-desc">Hulls, bridge, trusses and joints, winch mount and drives</span></li>
+      <li><span class="ms-status">Next</span><span class="ms-name">Build</span><span class="ms-desc">Fabricate the boards, cut the metal, print the hulls and assemble the electronics, pod and sonar</span></li>
+      <li><span class="ms-status">Planned</span><span class="ms-name">Firmware</span><span class="ms-desc">Waypoint navigation, surface sampling and depth logging, streamed to the dashboard</span></li>
+      <li><span class="ms-status">Planned</span><span class="ms-name">Field trials</span><span class="ms-desc">Surveys of small bodies of water, following the monitoring design developed with CRWA</span></li>
+    </ol>
+    <p class="ms-note">Status as of December 2026.</p>
+  </section>
+
+  <!-- MY V3 STRUCTURAL WORK -->
+  <section class="proj-section fade-up" id="structure">
+    <span class="section-label">09 — V3 · My Structural Work</span>
+    <h2 class="section-title">Holding two hulls together.</h2>
+    <div class="section-intro">
+      <p>V3's bridge, the arch that joins the two hulls, is 3D printed, and printed plastic alone isn't stiff or strong enough to hold two hulls together in waves. In November and December 2026 I designed the metal structure inside it: <strong>two aluminum trusses</strong>, the <strong>bolted joints</strong> that tie them to the hulls, and the <strong>mount that carries the sensor winch</strong>. I checked every part with finite element analysis (FEA) against a safety factor of 3, meaning each part should take three times its worst expected load before the metal starts to bend for good.</p>
+    </div>
+    <figure class="v3-figure">
+      <img src="images/dreams-v3-truss-cutaway.jpg" alt="The V3 SolidWorks model with the middle of the printed bridge cut away to show the two aluminum trusses inside it" width="1400" height="664" loading="lazy">
+      <figcaption>The V3 model with the middle of the bridge cut away to show the two trusses. Dr. Eams, the team's mascot, is on the near hull.</figcaption>
+    </figure>
+
+    <div class="work-block">
+      <span class="work-kicker">01 · Bridge trusses</span>
+      <h3 class="work-title">Letting the computer place the metal</h3>
+      <div class="num-row">
+        <div><b>310 g</b><span>Each truss</span></div>
+        <div><b>31%</b><span>Lighter than solid plate</span></div>
+        <div><b>66 MPa</b><span>Peak FEA stress</span></div>
+        <div><b>≈ 4</b><span>Safety factor</span></div>
       </div>
+      <div class="work-body">
+        <p>Each truss is a curved plate of <strong>1/4&nbsp;in (6.35&nbsp;mm) 6061-T6 aluminum</strong>, 45&nbsp;mm deep, running through the bridge from one hull to the other, one near the front of the bridge and one near the back. I designed them for the loads a catamaran's bridge sees: <strong>twisting</strong> when one hull meets a wave before the other (about 270&nbsp;N up at one foot and down at the other, per truss), the hulls <strong>spreading apart or folding in</strong> (100&nbsp;N per hull at each truss, about twice what a steep 20&nbsp;cm wake can do), and people <strong>lifting the boat</strong> by one hull or by the bridge.</p>
+        <p>Instead of guessing at a pattern, I ran a <strong>topology optimization</strong>: given the truss's outline and loads, the computer removed material wherever it was doing little work until only 40% of the plate was left. It kept both edges solid and filled the middle with diagonals at about 45°, a Warren truss, which carries the shear from a wave coming from either side in tension or compression. I turned that into a shape a waterjet can cut: ten 12&nbsp;mm diagonals between 6&nbsp;mm edges, every inside corner rounded because cracks start at sharp corners, solid legs and feet where it bolts down, and three 18&nbsp;mm holes in each curved end, where the metal carries the least.</p>
+        <p>FEA of the final shape, bolt holes included, across five load cases put the <strong>highest stress at 66&nbsp;MPa</strong>, next to a bolt hole: about a quarter of the 276&nbsp;MPa at which this aluminum yields, so a safety factor of about 4 against a target of 3. Each truss weighs about <strong>310&nbsp;g, 31% less than a solid plate</strong> (449&nbsp;g).</p>
+      </div>
+      <div class="fig-grid">
+        <figure class="fig">
+          <img src="images/dreams-v3-truss-topology.jpg" alt="What the topology optimization kept: solid edges, diagonals at about 45 degrees, small trusses in the curves and solid feet" width="1400" height="441" loading="lazy">
+          <figcaption>What the topology optimization kept: solid edges, ~45° diagonals across the middle, small trusses in the curves and solid feet</figcaption>
+        </figure>
+        <figure class="fig">
+          <img src="images/dreams-v3-truss-stress.jpg" alt="FEA stress map of the final truss, darker blue for higher stress, peaking at 66 MPa beside a bolt hole" width="1400" height="602" loading="lazy">
+          <figcaption>FEA of the final truss, the highest of five load cases at each point: 66&nbsp;MPa at most, beside a bolt hole, against 276&nbsp;MPa yield</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="work-block">
+      <span class="work-kicker">02 · Truss feet &amp; bridge bolts</span>
+      <h3 class="work-title">Bolting a 1/4-inch plate to a printed hull</h3>
+      <div class="num-row">
+        <div><b>1.9 kN</b><span>Worst bolt load</span></div>
+        <div><b>¼</b><span>Of that bolt's capacity</span></div>
+        <div><b>2</b><span>Shear planes per truss bolt</span></div>
+        <div><b>2 mm</b><span>Clearance to the bridge</span></div>
+      </div>
+      <div class="work-body">
+        <p>A 1/4&nbsp;in plate is too thin at its edge to bolt down, so each foot is clamped between <strong>a pair of aluminum angles</strong>, one on each face, with three M4 bolts through the truss. That puts every bolt through the truss in <strong>double shear</strong> and stops the truss from being pulled sideways. The angles' bases bolt down through the hull's lid with M5 bolts into an aluminum bracket set flush into a pocket in the hull's rim, so the lid still closes flat and seals on its foam gasket, and short metal sleeves in the lid's holes stop the bolts from crushing the printed plastic. When one hull meets a wave first, the most heavily loaded bolt carries about <strong>1.9&nbsp;kN, a quarter of what it can take</strong>.</p>
+        <p>The printed bridge splits into front and back halves that slide over the trusses from either end. Each truss is <strong>2&nbsp;mm smaller than the inside of the bridge all round</strong>, because a print this big comes out a millimetre or two undersize and the halves would otherwise jam. Eight M4 bolts into brass heat-set inserts hold the bridge to the front truss, placed where the stress check showed the metal has room to spare. I finished the drawing the trusses will be <strong>waterjet cut</strong> from at Northeastern's EXP Makerspace; the angles are cut and drilled from stock aluminum angle, because the makerspace's brake bends only about 1.5&nbsp;mm steel and our plate is four times thicker.</p>
+      </div>
+      <div class="fig-grid">
+        <figure class="fig full">
+          <img src="images/dreams-v3-truss-foot.jpg" alt="Drawing of one truss foot from the stern and from the side: the truss between two aluminum angles, with M4 bolts through the truss and M5 bolts with sleeves through the lid into the rim bracket" width="1400" height="638" loading="lazy">
+          <figcaption>One truss foot, from the stern (left) and the side (right): the truss sits between two aluminum angles on three M4 bolts, and M5 bolts with sleeves go down through the PLA lid into the rim bracket</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="work-block">
+      <span class="work-kicker">03 · Winch mount</span>
+      <h3 class="work-title">Hanging a winch without loading the plastic</h3>
+      <div class="num-row">
+        <div><b>1,000 N</b><span>Design pull</span></div>
+        <div><b>5</b><span>FEA load cases</span></div>
+        <div><b>≈ 3</b><span>Safety factor, every part</span></div>
+        <div><b>~7</b><span>Times the hardest possible snag</span></div>
+      </div>
+      <div class="work-body">
+        <p>The winch lowers the sensor pod into the water on a tether. The bridge's hollow inside is only about 49&nbsp;mm tall, too short for any drum, so the winch sits on top on a <strong>200 × 214&nbsp;mm plate of 1/4&nbsp;in aluminum</strong>, and its line drops through a 60&nbsp;mm hole halfway between the trusses, so each truss takes half the pull and the boat doesn't tip when the pod goes down.</p>
+        <p>A printed bridge is the wrong place to hang a winch from: plastic slowly gives under a steady load, and bolts in it work loose. So <strong>the bridge carries none of the pull</strong>. The plate stands on four short aluminum tubes that pass through the bridge's top onto a small aluminum angle bolted to the middle of each truss, with a bolt down through each tube, so the load goes from the winch to the trusses entirely through metal. The tubes stand 1&nbsp;mm proud, so the plate never presses on the plastic. Under the plate, a printed PETG bellmouth keeps the line off sharp edges whatever angle it leaves at, and its bottom flare doubles as the <strong>pod's dock</strong>: the pod's nose slides in, centers itself and stops swinging.</p>
+        <p>I checked every part with FEA at a <strong>1,000&nbsp;N pull</strong> (about 100&nbsp;kg) in five load cases, from the line leaving the middle or either end of the drum to the pod docking hard. That's more than twice the roughly 420&nbsp;N a snagged pod could pull before it dragged the hulls, with their 43&nbsp;kg of spare buoyancy, under; day to day the line carries about 50&nbsp;N. The analysis changed the design twice: my first version used 3/8&nbsp;in tubes, which reached 161&nbsp;MPa as the plate flexed and tipped their ends, and <strong>thick-walled 1/2&nbsp;in tubes halved that</strong>; and the line, leaving the end of the drum up to 26° off vertical, would have rubbed the plate, so I <strong>widened the hole from 52 to 60&nbsp;mm</strong>. Every part now has a safety factor of about 3 at the design pull, roughly seven times the hardest snag. The printed funnel's is about 7: I mapped the stress that would pull its printed layers apart, 2.9&nbsp;MPa at most against the roughly 20&nbsp;MPa they can take.</p>
+      </div>
+      <div class="fig-grid">
+        <figure class="fig">
+          <img src="images/dreams-v3-winch-layout.jpg" alt="Section through the middle of the bridge, drawn to scale: the V1-style winch drum on its aluminum plate, the line through the printed funnel, and the sensor pod docked between the hulls" width="1400" height="1014" loading="lazy">
+          <figcaption>The winch mount to scale, cut through the middle of the bridge: the V1-style drum on its plate, the line through the printed funnel, and the pod docked between the hulls</figcaption>
+        </figure>
+        <figure class="fig">
+          <img src="images/dreams-v3-winch-mount-stress.jpg" alt="FEA stress map of the front half of the winch mount: deck plate, tubes, aluminum angle and truss, peaking at 82 MPa at the tube ends" width="1400" height="1092" loading="lazy">
+          <figcaption>FEA of the mount's front half: 82&nbsp;MPa at most, at the tubes' ends with bolt clamp included, and 67&nbsp;MPa at a truss bolt hole, against 276&nbsp;MPa yield (241&nbsp;MPa for the tubes)</figcaption>
+        </figure>
+        <figure class="fig full">
+          <img src="images/dreams-v3-winch-plate-drawing.jpg" alt="Drawings of the 200 by 214 mm aluminum deck plate with its 60 mm line hole, and the printed bellmouth cut in half to show its bore" width="1400" height="623" loading="lazy">
+          <figcaption>The 200 × 214&nbsp;mm deck plate with its 60&nbsp;mm line hole, and the printed bellmouth cut in half: a 22&nbsp;mm throat flaring to 82&nbsp;mm at the mouth</figcaption>
+        </figure>
+      </div>
+      <div class="work-body" style="margin-top:1.5rem">
+        <p><strong>Next:</strong> measuring V1's winch so the plate can be drilled to fit it, then cutting the metal.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHERE IT'S HEADING -->
+  <section class="proj-section fade-up" id="heading">
+    <span class="section-label">10 — Where It's Heading</span>
+    <h2 class="section-title">Shaped by the people who sample water.</h2>
+    <div class="section-intro">
+      <p>V3 is being designed around real field needs, and its goal is deliberately focused: drive itself around small bodies of water and collect data at the surface. Collecting physical samples comes later.</p>
+    </div>
+    <div class="partner-grid">
+      <div class="partner-card">
+        <span class="partner-kind">Sponsor</span>
+        <span class="partner-name">PCBWay</span>
+        <p>Sponsors our circuit boards, from the 2-layer V3.1 starter board to the 4-layer V3 carrier. <a href="https://www.pcbway.com/project/sponsor/D_R_E_A_M_S_8235a92e.html" target="_blank" rel="noopener">Our project on PCBWay ↗</a></p>
+      </div>
+      <div class="partner-card">
+        <span class="partner-kind">Partner</span>
+        <span class="partner-name">Charles River Watershed Association (CRWA)</span>
+        <p>Helping us develop V3's monitoring design and follow proper guidelines for data collection.</p>
+      </div>
+      <div class="partner-card">
+        <span class="partner-kind">In conversation</span>
+        <span class="partner-name">Port of Oakland</span>
+        <p>Sediment sampling. Like CRWA, their teams still collect sediment samples by sending divers down.</p>
+      </div>
+      <div class="partner-card">
+        <span class="partner-kind">In talks</span>
+        <span class="partner-name">Marine Science Institute, Redwood City, CA</span>
+        <p>Talks about a possible program for their students.</p>
+      </div>
+    </div>
+    <div class="future-box">
+      <div class="future-box-title">First data, then samples</div>
+      <div class="future-box-body">
+        The first data will be <strong>water temperature, depth and GPS location</strong>, from sensors factory-tested against national measurement standards (NIST-traceable). The team will test in the lab until the boat is ready, then on the water.
+        <br><br>
+        Further out, a <strong>robotic arm on deck</strong> will work with the winch to bring back water and sediment samples, so nobody has to dive for them. Kyle is designing its joints around cycloidal gearboxes, and it builds on the Van Veen grab sediment sampler I designed for V1.
+        <br><br>
+        To finish V3, the team is looking for funding, a mentor in marine robotics or water quality, and places to machine and fabricate parts; the <a href="https://ka1e27.github.io/dreams/partners.html" target="_blank" rel="noopener">partners page ↗</a> has the details.
+      </div>
+    </div>
+    <div class="inline-links">
+      <a href="https://ka1e27.github.io/dreams/" target="_blank" rel="noopener" class="btn-outline">Official site ↗</a>
+      <a href="https://ka1e27.github.io/dreams/updates.html" target="_blank" rel="noopener" class="btn-outline">Weekly updates ↗</a>
+      <a href="https://www.instagram.com/dreams.boat.project/" target="_blank" rel="noopener" class="btn-outline">Instagram ↗</a>
     </div>
     <div class="cta-row">
       <a href="projects.html" class="btn-outline">← All Projects</a>
@@ -567,7 +836,7 @@ body.nav-open nav{background:var(--navy)}
 
 <footer>
   <span class="footer-copy">© 2026 Matthew Hong</span>
-  <span class="footer-copy" style="color:var(--accent)">D.R.E.A.M.S. · Northeastern University · London 2026</span>
+  <span class="footer-copy" style="color:var(--accent)">D.R.E.A.M.S. · Northeastern University · 2026</span>
 </footer>
 
 <script>
@@ -609,6 +878,8 @@ document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
   function captionFor(img){
     var n=img.nextElementSibling;
     if(n && /(^|\s)(img-caption|gallery-caption)(\s|$)/.test(n.className)) return n.textContent.trim();
+    var f=img.closest('figure'), fc=f && f.querySelector('figcaption');
+    if(fc && fc.textContent.trim()) return fc.textContent.trim();
     var c=img.parentElement.querySelector('.gallery-caption,.img-caption');
     return c ? c.textContent.trim() : (img.alt||'');
   }
