@@ -57,6 +57,10 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .img-grid.cols-2{grid-template-columns:1fr 1fr}
 .img-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .img-caption{font-family:var(--mono);font-size:0.68rem;color:var(--white-dimmer);letter-spacing:0.08em;margin-top:0.5rem}
+/* side-by-side photos keep their own shape; each row pairs two photos of the same shape */
+.img-grid.natural{gap:1.25rem 1rem;border-radius:0;overflow:visible}
+.img-grid.natural img{aspect-ratio:auto;height:auto;border-radius:4px}
+.img-grid.natural .img-caption{line-height:1.6;letter-spacing:0.04em}
 .spec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:1.5rem}
 .spec-card{background:var(--navy-2);border:1px solid var(--border);border-radius:4px;padding:1.25rem;transition:border-color 0.3s}
 .spec-card:hover{border-color:var(--border-accent)}
@@ -162,8 +166,34 @@ body.nav-open nav{background:var(--navy)}
     </div>
   </div>
 
+  <div class="proj-section fade-up" id="comparison">
+    <span class="section-label">03 — Side by Side</span>
+    <h2 class="section-title">Original vs. Mine</h2>
+    <div class="body-text">
+      <p>The injection-molded original from the bin next to my 3D-printed replacement. The original is the scuffed one, after time in the compost; mine shows its print lines. Both have the same <strong>21 × 7 grid of ventilation holes</strong>, the same three tabs split by notches, and the same raised grip bumps and vent slots along the tab edge.</p>
+    </div>
+    <div class="img-grid cols-2 natural">
+      <div>
+        <img src="images/compost-cover-vs-original-face-up.jpg" alt="The injection-molded original cover above Matthew's 3D-printed replacement, both face up on a concrete step" width="900" height="1200" loading="lazy">
+        <div class="img-caption">Face up: the injection-molded original (top) and my 3D print (bottom)</div>
+      </div>
+      <div>
+        <img src="images/compost-cover-vs-original-overlay.jpg" alt="The original cover, face up, laid over the 3D-printed replacement, which is face down" width="900" height="1200" loading="lazy">
+        <div class="img-caption">The original (face up) laid over my print (face down) to compare their outlines and hole spacing</div>
+      </div>
+      <div>
+        <img src="images/compost-cover-vs-original-stacked.jpg" alt="The original cover laid over the 3D-printed replacement, offset so the tabs, grip bumps and vent slots of both show" width="1200" height="900" loading="lazy">
+        <div class="img-caption">Stacked, both face up: the original over my print, offset so the tabs, grip bumps and vent slots of both show</div>
+      </div>
+      <div>
+        <img src="images/compost-cover-vs-original-back.jpg" alt="The 3D-printed replacement face down, showing the lip around each hole, next to the original face up" width="1200" height="900" loading="lazy">
+        <div class="img-caption">My print face down (left), showing the counterbored lip around each hole, next to the original face up (right)</div>
+      </div>
+    </div>
+  </div>
+
   <div class="proj-section fade-up">
-    <span class="section-label">03 — Materials</span>
+    <span class="section-label">04 — Materials</span>
     <h2 class="section-title">Bill of Materials</h2>
     <div class="spec-grid">
       <div class="spec-card">
@@ -186,7 +216,7 @@ body.nav-open nav{background:var(--navy)}
   </div>
 
   <div class="proj-section fade-up">
-    <span class="section-label">04 — Status</span>
+    <span class="section-label">05 — Status</span>
     <div class="future-box">
       <div class="future-box-title">Current Status — Completed</div>
       <div class="future-box-body">Design and printing are complete — the replacement cover is in active use as an additional tray in the composting system, giving the setup more coverage and airflow than the single stock tray allowed.</div>
