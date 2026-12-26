@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Matthew Hong — Mechanical Engineering Portfolio | Northeastern</title>
-<meta name="description" content="Mechanical Engineering student at Northeastern University building autonomous systems and test hardware. 75+ shock and vibration tests run for aerospace and defense clients. Seeking a Summer 2027 engineering internship.">
+<meta name="description" content="Mechanical Engineering student at Northeastern University building autonomous systems and test hardware. 75+ shock and vibration tests run for aerospace and defense clients. Available May – December 2027.">
 <meta name="author" content="Matthew Hong">
 <meta name="theme-color" content="#faf7f1">
 <link rel="canonical" href="https://matthewhong29.github.io/">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Matthew Hong — Engineering Portfolio">
 <meta property="og:title" content="Matthew Hong — Mechanical Engineering | Northeastern '29">
-<meta property="og:description" content="Mechanical Engineering student at Northeastern University building autonomous systems and test hardware. 75+ shock and vibration tests run for aerospace and defense clients. Seeking a Summer 2027 engineering internship.">
+<meta property="og:description" content="Mechanical Engineering student at Northeastern University building autonomous systems and test hardware. 75+ shock and vibration tests run for aerospace and defense clients. Available May – December 2027.">
 <meta property="og:url" content="https://matthewhong29.github.io/">
 <meta property="og:image" content="https://matthewhong29.github.io/images/og-card.jpg">
 <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="Matthew Hong, Mechanical Engineering, Northeastern '29, with the D.R.E.A.M.S. autonomous boat at St Katharine Docks">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Matthew Hong — Mechanical Engineering | Northeastern '29">
-<meta name="twitter:description" content="Mechanical Engineering student at Northeastern University building autonomous systems and test hardware. 75+ shock and vibration tests run for aerospace and defense clients. Seeking a Summer 2027 engineering internship.">
+<meta name="twitter:description" content="Mechanical Engineering student at Northeastern University building autonomous systems and test hardware. 75+ shock and vibration tests run for aerospace and defense clients. Available May – December 2027.">
 <meta name="twitter:image" content="https://matthewhong29.github.io/images/og-card.jpg">
 <script type="application/ld+json">
 {
@@ -32,7 +32,7 @@
   "jobTitle": "Mechanical Engineering Student",
   "email": "mailto:hong.matt@northeastern.edu",
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "Northeastern University" },
-  "knowsAbout": ["Mechanical Design", "SolidWorks", "Finite Element Analysis", "Shock and Vibration Testing", "Embedded Systems", "Autonomous Systems", "Python"],
+  "knowsAbout": ["Mechanical Design", "SolidWorks", "AutoCAD", "Shock and Vibration Testing", "Embedded Systems", "Autonomous Systems", "Python"],
   "sameAs": [
     "https://www.linkedin.com/in/matthew-hong-b64a79312",
     "https://github.com/matthewhong29"
@@ -573,6 +573,51 @@
     line-height: 1.75;
   }
 
+  /* ── COURSEWORK ── */
+  .course-heading {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 1.6rem;
+    line-height: 1.2;
+    color: var(--white);
+    margin: 1.5rem 0 1.5rem;
+    scroll-margin-top: 6rem;
+  }
+  .course-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+  .course-group {
+    background: var(--navy);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1.75rem;
+  }
+  .course-term {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+    margin-bottom: 0.35rem;
+  }
+  .course-title {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 1.2rem;
+    color: var(--white);
+    padding-bottom: 0.75rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .course-list { list-style: none; display: flex; flex-direction: column; gap: 0.85rem; }
+  .course-list li { font-size: 0.85rem; line-height: 1.6; color: var(--white-dim); }
+  .course-list strong { display: block; color: var(--white); font-weight: 500; }
+  @media (max-width: 900px) {
+    .course-grid { grid-template-columns: 1fr; gap: 0.9rem; }
+    .course-group { padding: 1.25rem; }
+  }
+
   /* ── SKILLS ── */
   #skills { background: var(--navy); }
   .skills-grid {
@@ -802,10 +847,10 @@ body.nav-open nav{background:var(--navy)}
       <a href="#projects" class="nav-dropdown-trigger">Projects <span class="caret" aria-hidden="true"></span></a>
       <ul class="nav-dropdown-menu">
         <li><a href="dreams.html">D.R.E.A.M.S. USV</a></li>
-        <li><a href="golf-net.html">DIY Golf Practice Net</a></li>
-        <li><a href="fishing-rod-clip.html">Magnetic Rod Clip</a></li>
-        <li><a href="compost-cover.html">Worm Compost Bin Cover</a></li>
-        <li><a href="quanta-labs.html">Smart Accelerometer Cabinet</a></li>
+        <li><a href="quanta-labs.html">Accelerometer Tracking System</a></li>
+        <li><a href="compost-cover.html">Reverse-Engineered Composter Tray</a></li>
+        <li><a href="golf-net.html">Golf Practice Net</a></li>
+        <li><a href="fishing-rod-clip.html">Magnetic Fishing Rod Clip</a></li>
         <li><a href="maze-robot.html">Autonomous Maze-Solving Robot</a></li>
         <li><a href="projects.html">View All Projects →</a></li>
       </ul>
@@ -821,7 +866,7 @@ body.nav-open nav{background:var(--navy)}
 <section id="hero">
   <div class="hero-grid-bg"></div>
   <div class="hero-text fade-up">
-    <div class="hero-availability"><span class="pulse-dot"></span>Seeking Summer 2027 Internship</div>
+    <div class="hero-availability"><span class="pulse-dot"></span>Available May – December 2027</div>
     <div class="hero-tag">Mechanical Engineering · Northeastern University '29</div>
     <h1 class="hero-name">Matthew<br><em>Hong</em></h1>
     <p class="hero-subtitle">
@@ -837,9 +882,9 @@ body.nav-open nav{background:var(--navy)}
   </div>
   <div class="hero-stats fade-up" style="transition-delay:0.2s">
     <div class="stat-item">
-      <span class="stat-num">3.76</span>
+      <span class="stat-num">3.73</span>
       <div class="stat-label">GPA</div>
-      <div class="stat-sub">Mechanical Engineering · EE &amp; Business minors</div>
+      <div class="stat-sub">Mechanical Engineering · EE minor</div>
     </div>
     <div class="stat-divider"></div>
     <div class="stat-item">
@@ -870,7 +915,7 @@ body.nav-open nav{background:var(--navy)}
         <p>
           I'm a second-year Mechanical Engineering student at <strong>Northeastern University</strong>,
           now based on campus in <strong>Boston</strong> after completing my first year abroad in the
-          <strong>London Scholar Program</strong>. I'm minoring in Electrical Engineering and Business, and
+          <strong>London Scholar Program</strong>. I'm minoring in Electrical Engineering, and
           I'm on Northeastern's <strong>PlusOne accelerated master's</strong> track: on course to finish my B.S.
           and a master's in 4.5 years total. My work sits at the intersection of mechanical design, embedded systems, and autonomous platforms.
         </p>
@@ -881,18 +926,18 @@ body.nav-open nav{background:var(--navy)}
           break them, and build them better.
         </p>
         <p>
-          Outside of engineering, I'm a competitive rower, an avid skier, and an F1 enthusiast who thinks
-          deeply about the engineering behind every lap time. I also enjoy working on my 1995 Toyota Tacoma SR5 — diagnosing electrical faults, restoring broken systems, and slowly building it out for overlanding.
+          Outside of engineering, I've rowed competitively for four years, and I ski, fly fish, backpack and
+          golf. I'm also an F1 enthusiast who thinks deeply about the engineering behind every lap time, and I enjoy
+          working on my 1995 Toyota Tacoma SR5 — diagnosing electrical faults, restoring broken systems, and slowly building it out for overlanding.
         </p>
       </div>
       <div class="tags">
         <span class="tag">Northeastern University</span>
-        <span class="tag">3.76 GPA</span>
+        <span class="tag">3.73 GPA</span>
         <span class="tag">PlusOne B.S./M.S. Track</span>
         <span class="tag">Boston, MA</span>
         <span class="tag">London Scholar Program Alum</span>
         <span class="tag">Electrical Engineering Minor</span>
-        <span class="tag">Business Minor</span>
         <span class="tag">Bay Area, CA (Hometown)</span>
       </div>
       <div class="about-links">
@@ -923,34 +968,32 @@ body.nav-open nav{background:var(--navy)}
         <div class="project-content">
           <div>
             <div class="project-meta">
-              <span class="project-year">2025–2026</span>
+              <span class="project-year">2025–Present</span>
               <span class="project-status status-ongoing">In Progress</span>
             </div>
             <h3 class="project-title">D.R.E.A.M.S.</h3>
-            <div class="project-role">Co-Founder · Mechanical &amp; Structural · Firmware · Planning &amp; Comms</div>
+            <div class="project-role">Co-Founder · Mechanical &amp; Structural <span style="white-space:nowrap">Co-Lead</span></div>
             <p class="project-desc">
-              An autonomous survey boat, now in its third version. Kyle Tran and I built V1 in one semester on a
-              £100 budget: it navigated to GPS waypoints on its own at St Katharine Docks, London, winched a
-              custom waterproof sensor pod down to profile the water, and radioed the data to shore over a
-              1&nbsp;km verified link. I built its hull, co-led the mechanical and structural design in SolidWorks —
-              including a Van Veen grab sediment sampler delivered with a full drawing package and BOM — and
-              co-wrote the MicroPython firmware with Kyle. For V3, now built by a team of five and sponsored by
-              PCBWay, I designed the hull and bridge layout and the aluminum structure inside the bridge: two
-              topology-optimized trusses, their bolted joints and the winch mount, all checked with FEA. I'm also
-              working out where Kyle's drive system mounts on the hulls.
+              An autonomous catamaran that surveys water quality, now in its third version. Kyle Tran and I built V1 in
+              one semester on a £100 budget: at St Katharine Docks, London, it navigated to GPS waypoints on its own,
+              lowered a sensor pod by winch, and radioed the data to shore. I built its hulls, co-led the mechanical
+              and structural design in SolidWorks, and co-wrote the MicroPython firmware. V3 is now in development with
+              a five-person team. For it I designed the twin 940&nbsp;mm hulls, the bridge layout, and the aluminum
+              structure inside the bridge: two 6061-T6 trusses, each 31% lighter than solid plate, with bolted joints
+              and a winch mount. I also lead planning and outreach, from marina access and PCBWay's sponsorship to
+              our partnership with the Charles River Watershed Association.
             </p>
           </div>
           <div class="project-tags">
             <span class="project-tag">SolidWorks</span>
-            <span class="project-tag">FEA</span>
-            <span class="project-tag">Topology Optimization</span>
+            <span class="project-tag">Structural Design</span>
+            <span class="project-tag">3D Printing</span>
             <span class="project-tag">Raspberry Pi Pico</span>
             <span class="project-tag">MicroPython</span>
             <span class="project-tag">Autonomous Navigation</span>
             <span class="project-tag">Sensor Integration</span>
             <span class="project-tag">Wireless Comms</span>
             <span class="project-tag">Fault-Tolerant Systems</span>
-            <span class="project-tag">3D Printing</span>
           </div>
           <div style="margin-top:1.5rem;display:flex;gap:0.6rem;flex-wrap:wrap">
             <a href="dreams.html" class="btn-primary" style="font-size:0.78rem;padding:0.65rem 1.5rem;">View Full Project →</a>
@@ -961,37 +1004,36 @@ body.nav-open nav{background:var(--navy)}
       </div>
     </div>
 
-    <!-- Smart Accelerometer Cabinet -->
+    <!-- Accelerometer Tracking System -->
     <div class="project-card fade-up" style="transition-delay:0.05s">
       <div class="project-card-inner">
         <div class="project-img">
           <div class="project-img-placeholder" style="background:none;">
-            <img loading="lazy" decoding="async" src="images/accel-cabinet-dashboard.jpg" alt="Smart Accelerometer Cabinet manager dashboard" style="width:100%;height:100%;object-fit:cover;object-position:top;position:absolute;inset:0;">
+            <img loading="lazy" decoding="async" src="images/accel-cabinet-dashboard.jpg" alt="Accelerometer Tracking System manager dashboard" style="width:100%;height:100%;object-fit:cover;object-position:top;position:absolute;inset:0;">
           </div>
-          <div class="project-img-tag">INTERNSHIP · SHIPPED</div>
+          <div class="project-img-tag">INTERNSHIP · DEPLOYED</div>
         </div>
         <div class="project-content">
           <div>
             <div class="project-meta">
               <span class="project-year">2026</span>
-              <span class="project-status status-complete">v1 Complete</span>
+              <span class="project-status status-complete">Trial Version Live</span>
             </div>
-            <h3 class="project-title">Smart Accelerometer Cabinet</h3>
+            <h3 class="project-title">Accelerometer Tracking System</h3>
             <div class="project-role">Sole Developer · Quanta Labs Internship</div>
             <p class="project-desc">
-              An inventory management and checkout system built to replace a manual sign-out process for a lab's
-              fleet of triaxial accelerometers. A Flask + SQLite web dashboard tracks checkout/return of a
-              125+ unit accelerometer inventory, with a planned scaled-up version adding RFID fob
-              access, solenoid-locked drawers, and LED status indicators — plus real-time availability lookups
-              for project engineers quoting jobs to customers.
+              Quanta Labs signed out its 125+ accelerometers by hand, so it was hard to see which were available or due
+              for calibration. I pitched the idea, got a budget, and built a Flask/SQLite web app with PIN sign-in,
+              group checkout and return, calibration alerts, and full audit history. It imports the lab's Excel list
+              daily and blocks out-of-calibration sensors. It's deployed in the lab as a working trial version; a
+              locking cabinet with RFID access is the planned next stage.
             </p>
           </div>
           <div class="project-tags">
+            <span class="project-tag">Python</span>
             <span class="project-tag">Flask</span>
             <span class="project-tag">SQLite</span>
-            <span class="project-tag">Python</span>
             <span class="project-tag">Inventory Systems</span>
-            <span class="project-tag">RFID / Access Control</span>
           </div>
           <div style="margin-top:1.5rem">
             <a href="quanta-labs.html" class="btn-primary" style="font-size:0.78rem;padding:0.65rem 1.5rem;">View Full Project →</a>
@@ -1000,8 +1042,44 @@ body.nav-open nav{background:var(--navy)}
       </div>
     </div>
 
-    <!-- Golf Net -->
+    <!-- Reverse-Engineered Composter Tray -->
     <div class="project-card fade-up" style="transition-delay:0.10s">
+      <div class="project-card-inner">
+        <div class="project-img">
+          <div class="project-img-placeholder" style="background:none;">
+            <img loading="lazy" decoding="async" src="images/compost-cover-card.jpg" alt="The injection-molded original composter tray (left) next to Matthew's 3D-printed one (right)" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
+          </div>
+          <div class="project-img-tag">CAD · 3D PRINTING</div>
+        </div>
+        <div class="project-content">
+          <div>
+            <div class="project-meta">
+              <span class="project-year">2026</span>
+              <span class="project-status status-complete">Completed</span>
+            </div>
+            <h3 class="project-title">Reverse-Engineered Composter Tray</h3>
+            <div class="project-role">Designer & Builder · Solo Project</div>
+            <p class="project-desc">
+              My worm composter came with one cover tray, and I needed a second one that fit the same way. I measured
+              the original, matched its 21 × 7 hole grid, hole lips, tabs, grip bumps, and vent slots in SolidWorks,
+              and printed it in ASA because it holds up to sun and heat. The printed tray fits the stack and is in use
+              as an additional tray.
+            </p>
+          </div>
+          <div class="project-tags">
+            <span class="project-tag">SolidWorks</span>
+            <span class="project-tag">3D Printing (ASA)</span>
+            <span class="project-tag">Reverse Engineering</span>
+          </div>
+          <div style="margin-top:1.5rem">
+            <a href="compost-cover.html" class="btn-primary" style="font-size:0.78rem;padding:0.65rem 1.5rem;">View Full Project →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Golf Net -->
+    <div class="project-card fade-up" style="transition-delay:0.15s">
       <div class="project-card-inner">
         <div class="project-img">
           <div class="project-img-placeholder" style="background:none;">
@@ -1018,18 +1096,16 @@ body.nav-open nav{background:var(--navy)}
             <h3 class="project-title">Golf Practice Net</h3>
             <div class="project-role">Designer & Builder · Solo Project</div>
             <p class="project-desc">
-              A 10 × 7.5 × 3 ft freestanding golf practice net designed from the ground up. Features a custom PVC
-              frame with 3D-printed ASA structural joints designed for UV and weather resistance, and
-              repurposed HDPE construction netting — about $50 all-in. Every joint and connection point was
-              designed in CAD before fabrication to ensure structural integrity under repeated impact loading.
+              A modular net for catching full-speed golf shots at home for much less than a commercial one. I modeled
+              the 10 × 7.5 × 3 ft frame in SolidWorks, with custom joints because standard PVC fittings don't come at
+              the brace angle I needed, and built it from reclaimed PVC and layered construction tarps. It's holding up
+              to full swings, for about $50. Printing the custom joints in ASA is next.
             </p>
           </div>
           <div class="project-tags">
-            <span class="project-tag">CAD Design</span>
-            <span class="project-tag">3D Printing (ASA)</span>
-            <span class="project-tag">Structural Design</span>
+            <span class="project-tag">SolidWorks</span>
             <span class="project-tag">PVC Fabrication</span>
-            <span class="project-tag">Load Analysis</span>
+            <span class="project-tag">Structural Design</span>
           </div>
           <div style="margin-top:1.5rem">
             <a href="golf-net.html" class="btn-primary" style="font-size:0.78rem;padding:0.65rem 1.5rem;">View Full Project →</a>
@@ -1038,12 +1114,12 @@ body.nav-open nav{background:var(--navy)}
       </div>
     </div>
 
-    <!-- Magnetic Rod Vest Clip -->
-    <div class="project-card fade-up" style="transition-delay:0.15s">
+    <!-- Magnetic Fishing Rod Clip -->
+    <div class="project-card fade-up" style="transition-delay:0.20s">
       <div class="project-card-inner">
         <div class="project-img">
           <div class="project-img-placeholder" style="background:none;">
-            <img loading="lazy" decoding="async" src="images/fishing-clip-vest-side-cad-render.jpg" alt="Magnetic Fishing Rod Vest Clip" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
+            <img loading="lazy" decoding="async" src="images/fishing-clip-vest-side-cad-render.jpg" alt="SolidWorks render of the vest side of the magnetic fishing rod clip" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
           </div>
           <div class="project-img-tag">CAD · HARDWARE</div>
         </div>
@@ -1053,58 +1129,23 @@ body.nav-open nav{background:var(--navy)}
               <span class="project-year">2026</span>
               <span class="project-status status-ongoing">In Progress</span>
             </div>
-            <h3 class="project-title">Magnetic Fishing Rod Vest Clip</h3>
+            <h3 class="project-title">Magnetic Fishing Rod Clip</h3>
             <div class="project-role">Designer & Builder · Solo Project</div>
             <p class="project-desc">
-              A two-part magnetic quick-release that holds a fly rod on a fishing vest between casts. The
-              vest-side housing carries pull loads through a ribbed internal gusset; the rod-side clamp snaps
-              onto the blank with four curved spring fingers. Paired epoxy-coated N52 magnets are spaced to
-              resist rotation and give a predictable release direction.
+              A two-part magnetic quick release that holds a fly rod on a fishing vest between casts. The vest side
+              carries the pull through a ribbed gusset, and the rod side snaps on with four curved spring fingers. Each
+              half has two N52 magnets, spaced apart so the rod resists twisting. Both parts are designed; testing the
+              holding force and release under load is next.
             </p>
           </div>
           <div class="project-tags">
-            <span class="project-tag">CAD Design</span>
+            <span class="project-tag">SolidWorks</span>
             <span class="project-tag">3D Printing (ASA)</span>
             <span class="project-tag">Magnet Engineering</span>
             <span class="project-tag">Hardware Design</span>
           </div>
           <div style="margin-top:1.5rem">
             <a href="fishing-rod-clip.html" class="btn-primary" style="font-size:0.78rem;padding:0.65rem 1.5rem;">View Full Project →</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Worm Compost Bin Cover -->
-    <div class="project-card fade-up" style="transition-delay:0.20s">
-      <div class="project-card-inner">
-        <div class="project-img">
-          <div class="project-img-placeholder" style="background:none;">
-            <img loading="lazy" decoding="async" src="images/compost-cover-card.jpg" alt="The injection-molded original compost bin cover (left) next to Matthew's 3D-printed replacement (right)" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
-          </div>
-          <div class="project-img-tag">CAD · 3D PRINTING</div>
-        </div>
-        <div class="project-content">
-          <div>
-            <div class="project-meta">
-              <span class="project-year">2026</span>
-              <span class="project-status status-complete">Completed</span>
-            </div>
-            <h3 class="project-title">Worm Compost Bin Cover</h3>
-            <div class="project-role">Designer & Builder · Solo Project</div>
-            <p class="project-desc">
-              A reverse-engineered replacement tray for a worm composting system that only shipped with one cover.
-              Modeled in SolidWorks to match the original's perforation pattern, grip divots, and vent slots,
-              then 3D-printed in ASA for outdoor durability. Now in active use as an additional tray.
-            </p>
-          </div>
-          <div class="project-tags">
-            <span class="project-tag">CAD Design</span>
-            <span class="project-tag">3D Printing (ASA)</span>
-            <span class="project-tag">Reverse Engineering</span>
-          </div>
-          <div style="margin-top:1.5rem">
-            <a href="compost-cover.html" class="btn-primary" style="font-size:0.78rem;padding:0.65rem 1.5rem;">View Full Project →</a>
           </div>
         </div>
       </div>
@@ -1117,7 +1158,7 @@ body.nav-open nav{background:var(--navy)}
           <div class="project-img-placeholder" style="background:none;">
             <img loading="lazy" decoding="async" src="images/maze-robot-built.jpg" alt="The finished maze-solving robot with tank tracks, an LCD status screen, and a Raspberry Pi Pico" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
           </div>
-          
+          <div class="project-img-tag">PARTNER PROJECT · ROBOTICS</div>
         </div>
         <div class="project-content">
           <div>
@@ -1136,11 +1177,10 @@ body.nav-open nav{background:var(--navy)}
             </p>
           </div>
           <div class="project-tags">
+            <span class="project-tag">AutoCAD</span>
+            <span class="project-tag">3D Printing</span>
             <span class="project-tag">Raspberry Pi Pico</span>
-            <span class="project-tag">MicroPython</span>
-            <span class="project-tag">Tank Drive</span>
             <span class="project-tag">Autonomous Navigation</span>
-            <span class="project-tag">Sensor Integration</span>
           </div>
           <div style="margin-top:1.5rem">
             <a href="maze-robot.html" class="btn-primary" style="font-size:0.78rem;padding:0.65rem 1.5rem;">View Full Project →</a>
@@ -1159,16 +1199,16 @@ body.nav-open nav{background:var(--navy)}
   <div class="exp-list">
 
     <div class="exp-item fade-up">
-      <div class="exp-date">June 2023 – Aug 2023<br>May 2026 – Aug 2026</div>
+      <div class="exp-date">May 2026 – July 2026</div>
       <div class="exp-content">
         <div class="exp-title">Intern — Shock and Vibration Team</div>
         <div class="exp-company">Quanta Labs · Santa Clara, CA</div>
         <ul class="exp-bullets">
-          <li>Ran <strong>75+ shock and vibration tests</strong> and worked directly with aerospace, defense, and industrial clients on project deliverables</li>
-          <li>Designed and built a <strong>Flask/SQLite web app</strong> that replaced manual tracking of a 125+ unit accelerometer inventory with PIN-based checkout, calibration-due alerts, and full audit history</li>
+          <li>Conducted <strong>75+ sine sweep, sine dwell, random, and shock tests</strong>, from setup and mounting through data monitoring, at levels up to about 45 g random and 50 g shock on space hardware</li>
+          <li>Identified problems with test fixtures and procedures and proposed fixes that the team adopted</li>
+          <li>Pitched and developed a <strong>Flask/SQLite web application</strong> to manage 125+ accelerometers, replacing manual tracking with PIN-based checkout, calibration-due alerts, and full audit history</li>
           <li>Designed and built a <strong>custom 3D test fixture</strong> for a customer's high-precision units</li>
-          <li>Authored and organized standard operating procedures supporting quality-system compliance; set up and monitored multi-hour stress tests</li>
-          <li>2023: supported battery testing for automotive and energy-sector clients — test setup, data collection, and reporting under senior engineers</li>
+          <li>Interfaced directly with aerospace, defense, and industrial clients to support project deliverables</li>
         </ul>
         <div style="margin-top:1rem">
           <a href="quanta-labs.html" style="font-family:var(--mono);font-size:0.72rem;letter-spacing:0.08em;color:var(--accent);text-decoration:none;border-bottom:1px solid var(--border-accent);padding-bottom:1px;">View Experience Page →</a>
@@ -1177,12 +1217,24 @@ body.nav-open nav{background:var(--navy)}
     </div>
 
     <div class="exp-item fade-up" style="transition-delay:0.05s">
-      <div class="exp-date">Sept 2025 – Present</div>
+      <div class="exp-date">June 2023 – Aug 2023</div>
+      <div class="exp-content">
+        <div class="exp-title">Intern — Shock and Vibration Team</div>
+        <div class="exp-company">Quanta Labs · Santa Clara, CA</div>
+        <ul class="exp-bullets">
+          <li>Authored and organized standard operating procedures to support company quality-system compliance</li>
+          <li>Assisted senior engineers in battery test setup, data collection, and reporting for automotive and energy clients</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp-item fade-up" style="transition-delay:0.05s">
+      <div class="exp-date">Expected May 2029</div>
       <div class="exp-content">
         <div class="exp-title">B.S. Mechanical Engineering · PlusOne M.S. Track</div>
         <div class="exp-company">Northeastern University · Boston, MA</div>
         <ul class="exp-bullets">
-          <li><strong>3.76 GPA</strong> · Minors in Electrical Engineering and Business</li>
+          <li><strong>3.73 GPA</strong> · Minor in Electrical Engineering · 72 credits completed</li>
           <li>PlusOne accelerated master's: I'll have the credits to complete my B.S. in Spring 2029 with half of my master's-level courses already taken, putting me on track to finish both degrees in <strong>4.5 years total</strong></li>
         </ul>
       </div>
@@ -1238,6 +1290,40 @@ body.nav-open nav{background:var(--navy)}
     </div>
 
   </div>
+
+  <h3 class="course-heading fade-up" id="coursework">Relevant coursework</h3>
+  <div class="course-grid">
+    <div class="course-group fade-up">
+      <div class="course-term">Fall 2026</div>
+      <h4 class="course-title">Mechanical Engineering</h4>
+      <ul class="course-list">
+        <li><strong>Statics</strong> 3D equilibrium, trusses, frames, friction, and shear and moment diagrams. Design problem on when four different vehicles tip or skid in high-G turns</li>
+        <li><strong>Thermodynamics</strong> Energy, entropy, and exergy analysis of power cycles, refrigeration, and moist air systems</li>
+        <li><strong>Materials Science &amp; Lab</strong> Phase diagrams, diffusion, strengthening mechanisms, and fracture. Lab reports on material identification and on the metallography of brass and heat-treated 4142 steel</li>
+      </ul>
+    </div>
+    <div class="course-group fade-up" style="transition-delay:0.05s">
+      <div class="course-term">Fall 2025 – Fall 2026</div>
+      <h4 class="course-title">Design, Math &amp; Science</h4>
+      <ul class="course-list">
+        <li><strong>Cornerstone of Engineering 1 &amp; 2</strong> Team design-and-build projects, including V1 of D.R.E.A.M.S.</li>
+        <li><strong>Probability &amp; Statistics</strong> Distributions, maximum likelihood, confidence intervals, and hypothesis testing</li>
+        <li><strong>Differential Equations &amp; Linear Algebra</strong></li>
+        <li><strong>Calculus III</strong></li>
+        <li><strong>Physics II &amp; Lab</strong> Electricity and magnetism</li>
+      </ul>
+    </div>
+    <div class="course-group fade-up" style="transition-delay:0.1s">
+      <div class="course-term">Spring 2027</div>
+      <h4 class="course-title">Enrolled</h4>
+      <ul class="course-list">
+        <li><strong>Mechanics of Materials &amp; Lab</strong> Stress, strain, torsion, bending, combined loading, and buckling</li>
+        <li><strong>Dynamics &amp; Lab</strong> Particle and rigid-body motion, and free and forced vibration</li>
+        <li><strong>Fluid Mechanics</strong> Hydrostatics, conservation laws, pipe flow, boundary layers, and drag</li>
+        <li><strong>Introduction to Flight</strong> Lift and drag, aircraft performance, and flight stability and control</li>
+      </ul>
+    </div>
+  </div>
 </section>
 
 <!-- SKILLS -->
@@ -1246,58 +1332,41 @@ body.nav-open nav{background:var(--navy)}
   <h2 class="section-title">Technical Toolkit</h2>
   <div class="skills-grid">
     <div class="skill-group fade-up">
-      <div class="skill-group-title">Engineering & Design</div>
+      <div class="skill-group-title">CAD &amp; Design</div>
       <ul class="skill-list">
-        <li>SolidWorks (CAD)</li>
+        <li>SolidWorks</li>
         <li>AutoCAD</li>
-        <li>3D Printing & Prototyping</li>
-        <li>Machining & Fabrication (lathe, laser cutter)</li>
-        <li>Structural Analysis &amp; FEA</li>
-        <li>Topology Optimization</li>
-        <li>Mechanical Design</li>
-        <li>Tolerance & GD&T</li>
+        <li>Engineering drawings</li>
+        <li>Bills of materials</li>
+        <li>Tolerancing</li>
       </ul>
     </div>
     <div class="skill-group fade-up" style="transition-delay:0.05s">
-      <div class="skill-group-title">Electronics & Systems</div>
-      <ul class="skill-list">
-        <li>Embedded Systems</li>
-        <li>Raspberry Pi / Pico</li>
-        <li>Sensor Integration</li>
-        <li>Wireless Communication</li>
-        <li>Circuit Design</li>
-      </ul>
-    </div>
-    <div class="skill-group fade-up" style="transition-delay:0.1s">
-      <div class="skill-group-title">Software</div>
+      <div class="skill-group-title">Programming &amp; Electronics</div>
       <ul class="skill-list">
         <li>Python</li>
         <li>MicroPython</li>
         <li>Java</li>
-        <li>Flask & SQLite</li>
-        <li>Autonomous Navigation</li>
-        <li>Data Logging & Acquisition</li>
-        <li>Microsoft Excel</li>
+        <li>Flask</li>
+        <li>SQLite</li>
+        <li>Raspberry Pi</li>
+      </ul>
+    </div>
+    <div class="skill-group fade-up" style="transition-delay:0.1s">
+      <div class="skill-group-title">Lab &amp; Shop</div>
+      <ul class="skill-list">
+        <li>Shock/vibration testing (Ling shakers, Econ controllers)</li>
+        <li>3D printing</li>
+        <li>Laser cutting</li>
+        <li>Lathe</li>
+        <li>Hand tools</li>
       </ul>
     </div>
     <div class="skill-group fade-up" style="transition-delay:0.15s">
-      <div class="skill-group-title">Domain Knowledge</div>
+      <div class="skill-group-title">Languages</div>
       <ul class="skill-list">
-        <li>Unmanned Surface Vehicles</li>
-        <li>Environmental Monitoring</li>
-        <li>Fault-Tolerant Systems</li>
-        <li>Shock & Vibration Testing</li>
-        <li>Battery Characterization</li>
-      </ul>
-    </div>
-    <div class="skill-group fade-up" style="transition-delay:0.2s">
-      <div class="skill-group-title">Professional</div>
-      <ul class="skill-list">
-        <li>Project Management</li>
-        <li>Systems Engineering</li>
-        <li>Technical Communication</li>
-        <li>Cross-functional Collaboration</li>
-        <li>Stakeholder Outreach</li>
+        <li>English (fluent)</li>
+        <li>Spanish (conversational)</li>
       </ul>
     </div>
   </div>
@@ -1309,7 +1378,7 @@ body.nav-open nav{background:var(--navy)}
     <div class="section-label" style="text-align:center; display:block;">05 — Contact</div>
     <h2 class="section-title" style="text-align:center;">Let's Connect</h2>
     <p class="contact-body">
-      <strong style="color:var(--white);">I'm currently seeking a Summer 2027 engineering internship</strong> —
+      <strong style="color:var(--white);">I'm available May – December 2027</strong> for an engineering internship in
       mechanical design, test engineering, autonomous systems, aerospace, or motorsports.
       I reply to every message, and I'm happy to walk through any project here in detail.
     </p>

@@ -2,21 +2,21 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Worm Compost Bin Cover — Matthew Hong</title>
-<meta name="description" content="A reverse-engineered replacement tray for a worm composting system, modeled in SolidWorks to match the original and 3D-printed in ASA for outdoor durability.">
+<title>Reverse-Engineered Composter Tray — Matthew Hong</title>
+<meta name="description" content="A second cover tray for a worm composter, reverse-engineered in SolidWorks to match the original's hole grid, tabs and grips, and 3D-printed in ASA. It fits the stack and is in use.">
 <meta name="author" content="Matthew Hong">
 <meta name="theme-color" content="#faf7f1">
 <link rel="canonical" href="https://matthewhong29.github.io/compost-cover.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Matthew Hong — Engineering Portfolio">
-<meta property="og:title" content="Worm Compost Bin Cover — Matthew Hong">
-<meta property="og:description" content="A reverse-engineered replacement tray for a worm composting system, modeled in SolidWorks to match the original and 3D-printed in ASA for outdoor durability.">
+<meta property="og:title" content="Reverse-Engineered Composter Tray — Matthew Hong">
+<meta property="og:description" content="A second cover tray for a worm composter, reverse-engineered in SolidWorks to match the original's hole grid, tabs and grips, and 3D-printed in ASA. It fits the stack and is in use.">
 <meta property="og:url" content="https://matthewhong29.github.io/compost-cover.html">
 <meta property="og:image" content="https://matthewhong29.github.io/images/compost-cover-cad-model.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Worm Compost Bin Cover — Matthew Hong">
-<meta name="twitter:description" content="A reverse-engineered replacement tray for a worm composting system, modeled in SolidWorks to match the original and 3D-printed in ASA for outdoor durability.">
+<meta name="twitter:title" content="Reverse-Engineered Composter Tray — Matthew Hong">
+<meta name="twitter:description" content="A second cover tray for a worm composter, reverse-engineered in SolidWorks to match the original's hole grid, tabs and grips, and 3D-printed in ASA. It fits the stack and is in use.">
 <meta name="twitter:image" content="https://matthewhong29.github.io/images/compost-cover-cad-model.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -111,6 +111,12 @@ body.nav-open nav{background:var(--navy)}
 .lb-cap{margin-top:1rem;font-family:var(--mono);font-size:0.74rem;letter-spacing:0.05em;color:rgba(250,247,241,0.9);text-align:center;max-width:70ch}
 .lb-close{position:absolute;top:1rem;right:1.25rem;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid rgba(250,247,241,0.45);background:rgba(20,17,14,0.4);color:#faf7f1;font-size:1.4rem;line-height:1;cursor:pointer}
 .lb-close:focus-visible{outline:2px solid #faf7f1;outline-offset:3px}
+/* ── goal / what I did / status ── */
+.brief{display:grid;grid-template-columns:1fr 1.7fr 1.1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.brief div{background:var(--navy-2);padding:1.35rem 1.5rem}
+.brief dt{font-family:var(--mono);font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--accent);margin-bottom:0.5rem}
+.brief dd{font-size:0.9rem;color:var(--white-dim);line-height:1.7}
+@media(max-width:900px){.brief{grid-template-columns:1fr}.brief div{padding:1.1rem 1.25rem}}
 </style>
 <noscript><style>.fade-up{opacity:1 !important;transform:none !important}</style></noscript>
 </head>
@@ -128,13 +134,13 @@ body.nav-open nav{background:var(--navy)}
   </ul>
 </nav>
 <div class="page-wrap">
-  <div class="breadcrumb fade-up"><a href="index.html">Portfolio</a><span>/</span><span>Projects</span><span>/</span><span>Worm Compost Bin Cover</span></div>
+  <div class="breadcrumb fade-up"><a href="index.html">Portfolio</a><span>/</span><span>Projects</span><span>/</span><span>Reverse-Engineered Composter Tray</span></div>
   <div class="hero-header fade-up">
     <span class="section-label">Personal Build · 2026</span>
-    <h1 class="page-title">Worm Compost Bin <em>Cover</em></h1>
-    <p class="page-subtitle">Reverse-Engineered Replacement Part · SolidWorks · 3D-Printed ASA</p>
+    <h1 class="page-title">Reverse-Engineered <em>Composter Tray</em></h1>
+    <p class="page-subtitle">Second Cover Tray for a Worm Composter · SolidWorks · 3D-Printed in ASA</p>
     <div class="badges">
-      <span class="badge">CAD Design</span>
+      <span class="badge">SolidWorks</span>
       <span class="badge">3D Printing (ASA)</span>
       <span class="badge">Reverse Engineering</span>
       <span class="badge">Solo Project</span>
@@ -142,12 +148,18 @@ body.nav-open nav{background:var(--navy)}
     </div>
   </div>
 
+  <dl class="brief fade-up">
+    <div><dt>Goal</dt><dd>My worm composter came with one cover tray, and I needed a second one that fit the same way.</dd></div>
+    <div><dt>What I did</dt><dd>Measured the original and matched its 21 × 7 hole grid, hole lips, tabs, grip bumps, and vent slots. Printed it in ASA because it holds up to sun and heat.</dd></div>
+    <div><dt>Result</dt><dd>The printed tray fits the stack and is in use as an additional tray.</dd></div>
+  </dl>
+
   <div class="proj-section fade-up">
     <span class="section-label">01 — Overview</span>
     <h2 class="section-title">Why Build It?</h2>
     <div class="body-text">
-      <p>Our worm composting system only shipped with a single cover tray, and running a healthy vermicomposting setup needs more airflow and coverage than one tray provides. Rather than buy an additional OEM tray at a markup, I reverse-engineered the original part in SolidWorks — matching its exact perforation pattern, finger-recess grips, and vent slot geometry — so it could be reproduced as needed.</p>
-      <p>The cover needed to replicate the original's function closely: dense ventilation holes for airflow into the bin, raised grip divots for lifting trays without disturbing the compost, and slotted vents along the ridges for additional gas exchange.</p>
+      <p>Running a healthy worm composter takes more airflow and coverage than the single tray it came with. Rather than buy an additional OEM tray at a markup, I reverse-engineered the original in SolidWorks so it could be reproduced as needed.</p>
+      <p>The tray needed to replicate the original's function closely: dense ventilation holes for airflow into the bin, raised grip divots for lifting trays without disturbing the compost, and slotted vents along the ridges for additional gas exchange.</p>
     </div>
   </div>
 
@@ -156,11 +168,11 @@ body.nav-open nav{background:var(--navy)}
     <h2 class="section-title">Replicating the Original</h2>
     <div class="body-text">
       <p>The part was modeled from measurements taken directly off the original tray — hole spacing, diameter, and the sloped rim around each perforation were all matched so the finished part would sit and stack identically to the factory piece. The raised oval divots along the ridgelines replicate the original's finger-grip points for lifting trays out of the stack.</p>
-      <p>Printed in <strong>ASA filament</strong> for the same reason as my other outdoor parts — the cover lives in a garage/outdoor composting setup and needs to hold up to UV exposure and temperature swings without becoming brittle.</p>
+      <p>Printed in <strong>ASA filament</strong> for the same reason as my other outdoor parts — the tray lives in a garage/outdoor composting setup and needs to hold up to UV exposure and temperature swings without becoming brittle.</p>
     </div>
     <div class="img-grid cols-1">
       <div>
-        <img src="images/compost-cover-cad-model.jpg" alt="Worm compost bin cover CAD model">
+        <img src="images/compost-cover-cad-model.jpg" alt="SolidWorks model of the composter tray">
         <div class="img-caption">Full CAD model — perforation pattern, grip divots, and vent slots</div>
       </div>
     </div>
@@ -170,24 +182,24 @@ body.nav-open nav{background:var(--navy)}
     <span class="section-label">03 — Side by Side</span>
     <h2 class="section-title">Original vs. Mine</h2>
     <div class="body-text">
-      <p>The injection-molded original from the bin next to my 3D-printed replacement. The original is the scuffed one, after time in the compost; mine shows its print lines. Both have the same outline, the same <strong>21 × 7 grid of ventilation holes</strong>, the same three tabs split by notches, and the same raised grip bumps and bars along the tab edge.</p>
-      <p>One difference you can see is <strong>hole size</strong>. On both covers each hole is wide on one face and narrows toward the other, but the printed holes came out a little smaller than the molded ones, as small holes often do in filament (FDM) printing.</p>
+      <p>The injection-molded original from the composter next to my 3D-printed tray. The original is the scuffed one, after time in the compost; mine shows its print lines. Both have the same outline, the same <strong>21 × 7 grid of ventilation holes</strong>, the same three tabs split by notches, and the same raised grip bumps and bars along the tab edge.</p>
+      <p>One difference you can see is <strong>hole size</strong>. On both trays each hole is wide on one face and narrows toward the other, but the printed holes came out a little smaller than the molded ones, as small holes often do in filament (FDM) printing.</p>
     </div>
     <div class="img-grid cols-2 natural">
       <div>
-        <img src="images/compost-cover-vs-original-face-up.jpg" alt="The injection-molded original cover above Matthew's 3D-printed replacement, both with their wide hole openings facing up" width="900" height="1200" loading="lazy">
+        <img src="images/compost-cover-vs-original-face-up.jpg" alt="The injection-molded original tray above Matthew's 3D-printed one, both with their wide hole openings facing up" width="900" height="1200" loading="lazy">
         <div class="img-caption">The injection-molded original (top) and my 3D print (bottom), both with their wide hole openings facing up</div>
       </div>
       <div>
-        <img src="images/compost-cover-vs-original-overlay.jpg" alt="The original cover laid over the 3D-printed replacement, which is face down" width="900" height="1200" loading="lazy">
+        <img src="images/compost-cover-vs-original-overlay.jpg" alt="The original tray laid over the 3D-printed one, which is face down" width="900" height="1200" loading="lazy">
         <div class="img-caption">The original laid over my print, which is face down, to compare their outlines and hole spacing</div>
       </div>
       <div>
-        <img src="images/compost-cover-vs-original-stacked.jpg" alt="The original cover, turned over, laid over the 3D-printed replacement and offset so the tabs, grip bumps and bars of both show" width="1200" height="900" loading="lazy">
+        <img src="images/compost-cover-vs-original-stacked.jpg" alt="The original tray, turned over, laid over the 3D-printed one and offset so the tabs, grip bumps and bars of both show" width="1200" height="900" loading="lazy">
         <div class="img-caption">The original, turned over to its narrow-hole side, laid over my print and offset so the tabs, grip bumps and bars of both show</div>
       </div>
       <div>
-        <img src="images/compost-cover-vs-original-back.jpg" alt="The flat underside of the 3D-printed replacement, with ring-shaped print lines around each hole, next to the narrow-hole side of the original" width="1200" height="900" loading="lazy">
+        <img src="images/compost-cover-vs-original-back.jpg" alt="The flat underside of the 3D-printed tray, with ring-shaped print lines around each hole, next to the narrow-hole side of the original" width="1200" height="900" loading="lazy">
         <div class="img-caption">My print's flat underside (left), with ring-shaped print lines around each hole, next to the original's narrow-hole side (right)</div>
       </div>
     </div>
@@ -220,12 +232,12 @@ body.nav-open nav{background:var(--navy)}
     <span class="section-label">05 — Status</span>
     <div class="future-box">
       <div class="future-box-title">Current Status — Completed</div>
-      <div class="future-box-body">Design and printing are complete — the replacement cover is in active use as an additional tray in the composting system, giving the setup more coverage and airflow than the single stock tray allowed.</div>
+      <div class="future-box-body">Design and printing are complete. The printed tray fits the stack and is in use as an additional tray, giving the composter more coverage and airflow than the single stock tray allowed.</div>
     </div>
     <div class="cta-row">
       <a href="projects.html" class="btn-outline">← All Projects</a>
       <a href="index.html#contact" class="btn-primary">Get in Touch ↗</a>
-      <a href="maze-robot.html" class="btn-outline">Next: Maze-Solving Robot →</a>
+      <a href="golf-net.html" class="btn-outline">Next: Golf Practice Net →</a>
     </div>
   </div>
 </div>

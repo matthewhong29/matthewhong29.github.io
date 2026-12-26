@@ -74,7 +74,7 @@
   /* invisible bridge so the menu doesn't close while the pointer crosses the gap */
   .nav-dropdown-menu::before { content: ''; position: absolute; left: 0; right: 0; top: -1rem; height: 1rem; }
   .nav-dropdown-menu {
-    position: absolute; top: 140%; left: 0; min-width: 220px;
+    position: absolute; top: 140%; left: 0; min-width: 270px;
     background: var(--navy-2); border: 1px solid var(--border); border-radius: 4px;
     padding: 0.5rem 0; list-style: none; display: none; box-shadow: 0 12px 24px rgba(43,38,32,0.14);
   }
@@ -212,10 +212,10 @@ body.nav-open nav{background:var(--navy)}
       <a href="index.html#projects" class="nav-dropdown-trigger">Projects <span class="caret" aria-hidden="true"></span></a>
       <ul class="nav-dropdown-menu">
         <li><a href="dreams.html">D.R.E.A.M.S. USV</a></li>
-        <li><a href="golf-net.html">DIY Golf Practice Net</a></li>
-        <li><a href="fishing-rod-clip.html">Magnetic Rod Clip</a></li>
-        <li><a href="compost-cover.html">Worm Compost Bin Cover</a></li>
-        <li><a href="quanta-labs.html">Smart Accelerometer Cabinet</a></li>
+        <li><a href="quanta-labs.html">Accelerometer Tracking System</a></li>
+        <li><a href="compost-cover.html">Reverse-Engineered Composter Tray</a></li>
+        <li><a href="golf-net.html">Golf Practice Net</a></li>
+        <li><a href="fishing-rod-clip.html">Magnetic Fishing Rod Clip</a></li>
         <li><a href="maze-robot.html">Autonomous Maze-Solving Robot</a></li>
         <li><a href="projects.html">View All Projects →</a></li>
       </ul>
@@ -245,29 +245,46 @@ body.nav-open nav{background:var(--navy)}
         </div>
         <div class="card-body">
           <div class="card-meta">
-            <span class="card-year">2025–2026</span>
+            <span class="card-year">2025–Present</span>
             <span class="card-status status-ongoing">In Progress</span>
           </div>
           <h2 class="card-title">D.R.E.A.M.S.</h2>
-          <div class="card-role">Co-Founder · Mechanical, Structural &amp; Firmware</div>
-          <p class="card-desc">An autonomous survey boat, now in its third version. V1 was built with Kyle Tran and water-tested at St Katharine Docks, London; for V3 I designed the aluminum bridge trusses, their bolted joints and the winch mount, checked with FEA.</p>
+          <div class="card-role">Co-Founder · Mechanical &amp; Structural <span style="white-space:nowrap">Co-Lead</span></div>
+          <p class="card-desc">An autonomous survey boat, now in its third version. Kyle Tran and I built V1 and water-tested it at St Katharine Docks, London. For V3 I designed the hull and bridge layout and the aluminum structure inside the bridge: two trusses, each 31% lighter than solid plate, with bolted joints and a winch mount.</p>
           <div class="card-link">View Full Project →</div>
         </div>
       </a>
 
       <a href="quanta-labs.html" class="project-card fade-up">
         <div class="card-img-wrap">
-          <img loading="lazy" decoding="async" src="images/accel-cabinet-dashboard.jpg" alt="Smart Accelerometer Cabinet manager dashboard" style="object-position:top;">
-          <div class="card-tag">INTERNSHIP · SHIPPED</div>
+          <img loading="lazy" decoding="async" src="images/accel-cabinet-dashboard.jpg" alt="Accelerometer Tracking System manager dashboard" style="object-position:top;">
+          <div class="card-tag">INTERNSHIP · DEPLOYED</div>
         </div>
         <div class="card-body">
           <div class="card-meta">
             <span class="card-year">2026</span>
-            <span class="card-status status-complete">v1 Complete</span>
+            <span class="card-status status-complete">Trial Version Live</span>
           </div>
-          <h2 class="card-title">Smart Accelerometer Cabinet</h2>
+          <h2 class="card-title">Accelerometer Tracking System</h2>
           <div class="card-role">Sole Developer · Quanta Labs Internship</div>
-          <p class="card-desc">A Flask + SQLite inventory dashboard replacing manual sign-out for a lab's fleet of triaxial accelerometers, with a planned RFID-locking cabinet upgrade.</p>
+          <p class="card-desc">A Flask/SQLite web app that replaced signing out a lab's 125+ accelerometers by hand, with PIN sign-in, group checkout, and calibration alerts. It's deployed as a working trial version; a locking cabinet with RFID access is the planned next stage.</p>
+          <div class="card-link">View Full Project →</div>
+        </div>
+      </a>
+
+      <a href="compost-cover.html" class="project-card fade-up">
+        <div class="card-img-wrap">
+          <img loading="lazy" decoding="async" src="images/compost-cover-card.jpg" alt="The injection-molded original composter tray (left) next to Matthew's 3D-printed one (right)">
+          <div class="card-tag">CAD · 3D PRINTING</div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-year">2026</span>
+            <span class="card-status status-complete">Completed</span>
+          </div>
+          <h2 class="card-title">Reverse-Engineered Composter Tray</h2>
+          <div class="card-role">Designer & Builder · Solo Project</div>
+          <p class="card-desc">A second cover tray for my worm composter, matched to the original's 21 × 7 hole grid, hole lips, tabs, grip bumps, and vent slots, and printed in ASA. It fits the stack and is in use as an additional tray.</p>
           <div class="card-link">View Full Project →</div>
         </div>
       </a>
@@ -284,14 +301,14 @@ body.nav-open nav{background:var(--navy)}
           </div>
           <h2 class="card-title">Golf Practice Net</h2>
           <div class="card-role">Designer & Builder · Solo Project</div>
-          <p class="card-desc">A 10 × 7.5 × 3 ft freestanding golf practice net with a custom PVC frame and 3D-printed ASA structural joints, engineered in CAD for weather and impact resistance.</p>
+          <p class="card-desc">A 10 × 7.5 × 3 ft net for full-speed golf shots at home, modeled in SolidWorks and built from reclaimed PVC and layered construction tarps for about $50. It's holding up to full swings; printing its custom joints in ASA is next.</p>
           <div class="card-link">View Full Project →</div>
         </div>
       </a>
 
       <a href="fishing-rod-clip.html" class="project-card fade-up">
         <div class="card-img-wrap">
-          <img loading="lazy" decoding="async" src="images/fishing-clip-vest-side-cad-render.jpg" alt="Magnetic Fishing Rod Vest Clip">
+          <img loading="lazy" decoding="async" src="images/fishing-clip-vest-side-cad-render.jpg" alt="SolidWorks render of the vest side of the magnetic fishing rod clip">
           <div class="card-tag">CAD · HARDWARE</div>
         </div>
         <div class="card-body">
@@ -299,26 +316,9 @@ body.nav-open nav{background:var(--navy)}
             <span class="card-year">2026</span>
             <span class="card-status status-ongoing">In Progress</span>
           </div>
-          <h2 class="card-title">Magnetic Fishing Rod Vest Clip</h2>
+          <h2 class="card-title">Magnetic Fishing Rod Clip</h2>
           <div class="card-role">Designer & Builder · Solo Project</div>
-          <p class="card-desc">A DIY magnetic quick-release system for attaching a fishing rod to a vest — dual N52 magnets and a spring-finger clamp for a secure, one-handed release.</p>
-          <div class="card-link">View Full Project →</div>
-        </div>
-      </a>
-
-      <a href="compost-cover.html" class="project-card fade-up">
-        <div class="card-img-wrap">
-          <img loading="lazy" decoding="async" src="images/compost-cover-card.jpg" alt="The injection-molded original compost bin cover (left) next to Matthew's 3D-printed replacement (right)">
-          <div class="card-tag">CAD · 3D PRINTING</div>
-        </div>
-        <div class="card-body">
-          <div class="card-meta">
-            <span class="card-year">2026</span>
-            <span class="card-status status-complete">Completed</span>
-          </div>
-          <h2 class="card-title">Worm Compost Bin Cover</h2>
-          <div class="card-role">Designer & Builder · Solo Project</div>
-          <p class="card-desc">A reverse-engineered replacement tray for a worm composting system, matched to the original's perforation pattern and 3D-printed in ASA.</p>
+          <p class="card-desc">A two-part magnetic quick release that holds a fly rod on a fishing vest between casts, with two N52 magnets in each half and a spring-finger clamp. Both parts are designed; testing the holding force and release under load is next.</p>
           <div class="card-link">View Full Project →</div>
         </div>
       </a>
@@ -326,7 +326,7 @@ body.nav-open nav{background:var(--navy)}
       <a href="maze-robot.html" class="project-card fade-up">
         <div class="card-img-wrap">
           <img loading="lazy" decoding="async" src="images/maze-robot-built.jpg" alt="The finished maze-solving robot with tank tracks, an LCD status screen, and a Raspberry Pi Pico">
-          
+          <div class="card-tag">PARTNER PROJECT · ROBOTICS</div>
         </div>
         <div class="card-body">
           <div class="card-meta">

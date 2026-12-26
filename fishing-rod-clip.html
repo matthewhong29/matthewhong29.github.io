@@ -2,21 +2,21 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Magnetic Rod Vest Clip — Matthew Hong</title>
-<meta name="description" content="A magnetic quick-release system for attaching a fishing rod to a vest: dual N52 magnets and a spring-finger clamp, designed in CAD and printed in ASA.">
+<title>Magnetic Fishing Rod Clip — Matthew Hong</title>
+<meta name="description" content="A two-part magnetic quick release that holds a fly rod on a fishing vest between casts: two N52 magnets in each half and a spring-finger clamp, designed in SolidWorks for 3D printing in ASA.">
 <meta name="author" content="Matthew Hong">
 <meta name="theme-color" content="#faf7f1">
 <link rel="canonical" href="https://matthewhong29.github.io/fishing-rod-clip.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Matthew Hong — Engineering Portfolio">
-<meta property="og:title" content="Magnetic Fishing Rod Vest Clip — Matthew Hong">
-<meta property="og:description" content="A magnetic quick-release system for attaching a fishing rod to a vest: dual N52 magnets and a spring-finger clamp, designed in CAD and printed in ASA.">
+<meta property="og:title" content="Magnetic Fishing Rod Clip — Matthew Hong">
+<meta property="og:description" content="A two-part magnetic quick release that holds a fly rod on a fishing vest between casts: two N52 magnets in each half and a spring-finger clamp, designed in SolidWorks for 3D printing in ASA.">
 <meta property="og:url" content="https://matthewhong29.github.io/fishing-rod-clip.html">
 <meta property="og:image" content="https://matthewhong29.github.io/images/fishing-clip-vest-side-cad-render.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Magnetic Fishing Rod Vest Clip — Matthew Hong">
-<meta name="twitter:description" content="A magnetic quick-release system for attaching a fishing rod to a vest: dual N52 magnets and a spring-finger clamp, designed in CAD and printed in ASA.">
+<meta name="twitter:title" content="Magnetic Fishing Rod Clip — Matthew Hong">
+<meta name="twitter:description" content="A two-part magnetic quick release that holds a fly rod on a fishing vest between casts: two N52 magnets in each half and a spring-finger clamp, designed in SolidWorks for 3D printing in ASA.">
 <meta name="twitter:image" content="https://matthewhong29.github.io/images/fishing-clip-vest-side-cad-render.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"><style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
@@ -98,6 +98,12 @@ body.nav-open nav{background:var(--navy)}
 .lb-cap{margin-top:1rem;font-family:var(--mono);font-size:0.74rem;letter-spacing:0.05em;color:rgba(250,247,241,0.9);text-align:center;max-width:70ch}
 .lb-close{position:absolute;top:1rem;right:1.25rem;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid rgba(250,247,241,0.45);background:rgba(20,17,14,0.4);color:#faf7f1;font-size:1.4rem;line-height:1;cursor:pointer}
 .lb-close:focus-visible{outline:2px solid #faf7f1;outline-offset:3px}
+/* ── goal / what I did / status ── */
+.brief{display:grid;grid-template-columns:1fr 1.7fr 1.1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.brief div{background:var(--navy-2);padding:1.35rem 1.5rem}
+.brief dt{font-family:var(--mono);font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--accent);margin-bottom:0.5rem}
+.brief dd{font-size:0.9rem;color:var(--white-dim);line-height:1.7}
+@media(max-width:900px){.brief{grid-template-columns:1fr}.brief div{padding:1.1rem 1.25rem}}
 </style>
 <noscript><style>.fade-up{opacity:1 !important;transform:none !important}</style></noscript>
 </head>
@@ -115,19 +121,25 @@ body.nav-open nav{background:var(--navy)}
   </ul>
 </nav>
 <div class="page-wrap">
-  <div class="breadcrumb fade-up"><a href="index.html">Portfolio</a><span>/</span><span>Projects</span><span>/</span><span>Magnetic Rod Vest Clip</span></div>
+  <div class="breadcrumb fade-up"><a href="index.html">Portfolio</a><span>/</span><span>Projects</span><span>/</span><span>Magnetic Fishing Rod Clip</span></div>
   <div class="hero-header fade-up">
     <span class="section-label">Personal Build · 2026</span>
-    <h1 class="page-title">Magnetic Fishing Rod <em>Vest Clip</em></h1>
-    <p class="page-subtitle">3D-Printed ASA · Dual N52 Neodymium Magnets · Two-Part Quick-Release System</p>
+    <h1 class="page-title">Magnetic Fishing Rod <em>Clip</em></h1>
+    <p class="page-subtitle">Two-Part Quick Release · Dual N52 Neodymium Magnets · SolidWorks, 3D Printing in ASA</p>
     <div class="badges">
-      <span class="badge">CAD Design</span>
+      <span class="badge">SolidWorks</span>
       <span class="badge">3D Printing (ASA)</span>
       <span class="badge">Magnet Engineering</span>
       <span class="badge">Solo Project</span>
       <span class="badge badge-yellow">In Progress</span>
     </div>
   </div>
+
+  <dl class="brief fade-up">
+    <div><dt>Goal</dt><dd>Hold a fly rod on a fishing vest between casts.</dd></div>
+    <div><dt>What I did</dt><dd>Designed a two-part magnetic quick release. The vest side carries the pull through a ribbed gusset, and the rod side snaps on with four curved spring fingers. Each half has two N52 magnets, spaced apart so the rod resists twisting.</dd></div>
+    <div><dt>Status</dt><dd>Both parts are designed. Next is testing the holding force and release under load.</dd></div>
+  </dl>
 
   <div class="proj-section fade-up">
     <span class="section-label">01 — Overview</span>
@@ -143,8 +155,8 @@ body.nav-open nav{background:var(--navy)}
     <h2 class="section-title">Two-Part System</h2>
     <div class="body-text">
       <p>The <strong>vest-side housing</strong> features a D-ring loop at the top for attachment to vest webbing or a D-ring, with a ribbed internal gusset structure that transfers pull loads efficiently rather than relying on wall thickness alone. The magnet pocket sits at the base, recessed and oriented to align precisely with the rod-side magnet.</p>
-      <p>The <strong>rod-side clamp</strong> uses four curved spring fingers that flex outward to snap around the rod blank, then return inward to grip it. This allows tool-free installation and removal while maintaining a secure hold under fishing conditions. The same magnet pocket geometry mirrors the vest side for consistent engagement. Rod blank dimensions are being measured to finalize the finger geometry for a tight, rattle-free fit.</p>
-      <p>Both parts are printed in <strong>ASA filament</strong> for UV and weather resistance. Dual <strong>epoxy-coated N52 neodymium disc magnets</strong> are spaced apart in each housing to resist rotation and provide a predictable, consistent release direction.</p>
+      <p>The <strong>rod-side clamp</strong> uses four curved spring fingers that flex outward to snap around the rod blank, then return inward to grip it. That way it goes on and comes off without tools. The same magnet pocket geometry mirrors the vest side for consistent engagement, and the fingers are sized to the rod blank for a tight, rattle-free fit.</p>
+      <p>Both parts are designed for printing in <strong>ASA filament</strong>, for its UV and weather resistance. Dual <strong>epoxy-coated N52 neodymium disc magnets</strong> are spaced apart in each housing to resist rotation and provide a predictable, consistent release direction.</p>
     </div>
     <div class="img-grid cols-2">
       <div>
@@ -193,12 +205,12 @@ body.nav-open nav{background:var(--navy)}
     <span class="section-label">04 — Status</span>
     <div class="future-box">
       <div class="future-box-title">Current Status — In Progress</div>
-      <div class="future-box-body">Vest-side housing CAD is complete. Rod-side clamp design is complete pending final rod blank diameter measurement to confirm spring finger geometry. Magnets sourced. Next steps: finalize rod-side dimensions, print both parts, and test magnetic engagement force and retention under load.</div>
+      <div class="future-box-body">Both parts are designed, and the magnets are sourced. Next is testing the holding force and release under load.</div>
     </div>
     <div class="cta-row">
       <a href="projects.html" class="btn-outline">← All Projects</a>
       <a href="index.html#contact" class="btn-primary">Get in Touch ↗</a>
-      <a href="compost-cover.html" class="btn-outline">Next: Compost Bin Cover →</a>
+      <a href="maze-robot.html" class="btn-outline">Next: Maze-Solving Robot →</a>
     </div>
   </div>
 </div>
