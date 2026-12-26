@@ -98,6 +98,12 @@ body.nav-open nav{background:var(--navy)}
 .lb-cap{margin-top:1rem;font-family:var(--mono);font-size:0.74rem;letter-spacing:0.05em;color:rgba(250,247,241,0.9);text-align:center;max-width:70ch}
 .lb-close{position:absolute;top:1rem;right:1.25rem;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid rgba(250,247,241,0.45);background:rgba(20,17,14,0.4);color:#faf7f1;font-size:1.4rem;line-height:1;cursor:pointer}
 .lb-close:focus-visible{outline:2px solid #faf7f1;outline-offset:3px}
+/* ── goal / what I did / status ── */
+.brief{display:grid;grid-template-columns:1fr 1.7fr 1.1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.brief div{background:var(--navy-2);padding:1.35rem 1.5rem}
+.brief dt{font-family:var(--mono);font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--accent);margin-bottom:0.5rem}
+.brief dd{font-size:0.9rem;color:var(--white-dim);line-height:1.7}
+@media(max-width:900px){.brief{grid-template-columns:1fr}.brief div{padding:1.1rem 1.25rem}}
 </style>
 <noscript><style>.fade-up{opacity:1 !important;transform:none !important}</style></noscript>
 </head>
@@ -122,7 +128,7 @@ body.nav-open nav{background:var(--navy)}
     <p class="page-subtitle">Intern — Shock and Vibration Team · Santa Clara, CA</p>
     <div class="badges">
       <span class="badge">June 2023 – Aug 2023</span>
-      <span class="badge">May 2026 – Aug 2026</span>
+      <span class="badge">May 2026 – July 2026</span>
       <span class="badge badge-yellow">Returning Intern</span>
     </div>
   </div>
@@ -131,17 +137,22 @@ body.nav-open nav{background:var(--navy)}
     <span class="section-label">01 — Role</span>
     <h2 class="section-title">Shock & Vibration Testing</h2>
     <div class="body-text">
-      <p>Quanta Labs is a Santa Clara-based testing and engineering services firm. As a returning intern on the Shock and Vibration team, I conducted <strong>over 75 shock and vibration tests</strong> and interfaced directly with aerospace, defense, and industrial clients to support project deliverables.</p>
-      <p>Responsibilities span <strong>test setup, execution, data collection, and documentation</strong> — including authoring and organizing standard operating procedures supporting compliance with company quality-system requirements. Testing involves multi-hour stress tests on professional shock and vibration equipment requiring safety certification to operate. I also customized and fabricated a three-dimensional test environment to meet customers' high-precision test requirements.</p>
-      <p>During my first summer at Quanta Labs (2023) I <strong>supported battery testing operations</strong> for automotive and energy-sector clients, assisting senior engineers with test setup, data collection, and reporting.</p>
+      <p>Quanta Labs is a Santa Clara-based testing and engineering services firm. In summer 2026 I returned to the Shock and Vibration team and conducted <strong>75+ sine sweep, sine dwell, random, and shock tests</strong>, from setup and mounting through data monitoring, at levels up to about 45&nbsp;g random and 50&nbsp;g shock on space hardware. I also interfaced directly with aerospace, defense, and industrial clients to support project deliverables.</p>
+      <p>Testing involves multi-hour stress tests on professional shock and vibration equipment requiring safety certification to operate. Along the way I <strong>identified problems with test fixtures and procedures and proposed fixes that the team adopted</strong>, and I designed and built a <strong>custom 3D test fixture</strong> for a customer's high-precision units.</p>
+      <p>During my first summer at Quanta Labs (2023) I <strong>authored and organized standard operating procedures</strong> to support the company's quality-system compliance, and assisted senior engineers in battery test setup, data collection, and reporting for automotive and energy clients.</p>
     </div>
   </div>
 
   <div class="proj-section fade-up">
     <span class="section-label">02 — Internship Work</span>
-    <h2 class="section-title">Smart Accelerometer Cabinet</h2>
+    <h2 class="section-title">Accelerometer Tracking System</h2>
+    <dl class="brief fade-up" style="margin-bottom:1.5rem">
+      <div><dt>Problem</dt><dd>The lab signed out 125+ accelerometers by hand, so it was hard to see which were available or due for calibration.</dd></div>
+      <div><dt>What I built</dt><dd>I pitched the idea, got a budget, and built a web app with PIN sign-in, group checkout and return, and alerts for sensors that are expired or due within 7 or 30 days. It imports the lab's Excel list daily and blocks out-of-calibration sensors.</dd></div>
+      <div><dt>Result</dt><dd>Deployed in the lab as a working trial version. A locking cabinet with RFID access is the planned next stage.</dd></div>
+    </dl>
     <div class="body-text">
-      <p>My primary intern project: an inventory management and checkout system for the lab's fleet of triaxial accelerometers, replacing a manual sign-out process with a <strong>Flask + SQLite web dashboard</strong>. This first iteration — internally called the "Trial Run" — is a deliberately software-first build tracking a <strong>125+ unit accelerometer inventory</strong>: PIN-based sign-in, direct multi-select checkout/return, and full calibration tracking, all running ahead of the RFID badge and solenoid-locked hardware planned for the full version.</p>
+      <p>I was the sole developer, working in <strong>Python, Flask, and SQLite</strong>. This first version, internally called the "Trial Run," is deliberately software-first: a web dashboard with full audit history for the lab's triaxial accelerometers, running ahead of the RFID badges and solenoid-locked drawers planned for the full version.</p>
       <p>Other Quanta Labs projects remain under NDA and will be added here as they're cleared for public disclosure.</p>
     </div>
 
@@ -212,7 +223,7 @@ body.nav-open nav{background:var(--navy)}
       <div class="spec-card">
         <div class="spec-title">Testing</div>
         <ul class="spec-list">
-          <li>Shock and vibration testing equipment</li>
+          <li>Shock and vibration testing (Ling shakers, Econ controllers)</li>
           <li>Multi-hour stress test setup and monitoring</li>
           <li>Structural failure observation and documentation</li>
         </ul>
@@ -248,7 +259,7 @@ body.nav-open nav{background:var(--navy)}
     <div class="cta-row">
       <a href="index.html#experience" class="btn-outline">← Experience</a>
       <a href="index.html#contact" class="btn-primary">Get in Touch ↗</a>
-      <a href="golf-net.html" class="btn-outline">Next: Golf Practice Net →</a>
+      <a href="compost-cover.html" class="btn-outline">Next: Composter Tray →</a>
     </div>
   </div>
 </div>

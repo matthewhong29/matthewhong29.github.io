@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Golf Practice Net — Matthew Hong</title>
-<meta name="description" content="A 10 × 7.5 × 3 ft freestanding golf practice net with a custom PVC frame and 3D-printed ASA structural joints, engineered in CAD for impact and weather resistance.">
+<meta name="description" content="A 10 × 7.5 × 3 ft golf practice net, modeled in SolidWorks and built from reclaimed PVC and layered construction tarps for about $50. It is holding up to full swings; custom joints printed in ASA are next.">
 <meta name="author" content="Matthew Hong">
 <meta name="theme-color" content="#faf7f1">
 <link rel="canonical" href="https://matthewhong29.github.io/golf-net.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Matthew Hong — Engineering Portfolio">
-<meta property="og:title" content="DIY Golf Practice Net — Matthew Hong">
-<meta property="og:description" content="A 10 × 7.5 × 3 ft freestanding golf practice net with a custom PVC frame and 3D-printed ASA structural joints, engineered in CAD for impact and weather resistance.">
+<meta property="og:title" content="Golf Practice Net — Matthew Hong">
+<meta property="og:description" content="A 10 × 7.5 × 3 ft golf practice net, modeled in SolidWorks and built from reclaimed PVC and layered construction tarps for about $50. It is holding up to full swings; custom joints printed in ASA are next.">
 <meta property="og:url" content="https://matthewhong29.github.io/golf-net.html">
 <meta property="og:image" content="https://matthewhong29.github.io/images/golf-net-full-assembly-cad-model.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DIY Golf Practice Net — Matthew Hong">
-<meta name="twitter:description" content="A 10 × 7.5 × 3 ft freestanding golf practice net with a custom PVC frame and 3D-printed ASA structural joints, engineered in CAD for impact and weather resistance.">
+<meta name="twitter:title" content="Golf Practice Net — Matthew Hong">
+<meta name="twitter:description" content="A 10 × 7.5 × 3 ft golf practice net, modeled in SolidWorks and built from reclaimed PVC and layered construction tarps for about $50. It is holding up to full swings; custom joints printed in ASA are next.">
 <meta name="twitter:image" content="https://matthewhong29.github.io/images/golf-net-full-assembly-cad-model.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -110,6 +110,12 @@ body.nav-open nav{background:var(--navy)}
 .lb-cap{margin-top:1rem;font-family:var(--mono);font-size:0.74rem;letter-spacing:0.05em;color:rgba(250,247,241,0.9);text-align:center;max-width:70ch}
 .lb-close{position:absolute;top:1rem;right:1.25rem;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid rgba(250,247,241,0.45);background:rgba(20,17,14,0.4);color:#faf7f1;font-size:1.4rem;line-height:1;cursor:pointer}
 .lb-close:focus-visible{outline:2px solid #faf7f1;outline-offset:3px}
+/* ── goal / what I did / status ── */
+.brief{display:grid;grid-template-columns:1fr 1.7fr 1.1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.brief div{background:var(--navy-2);padding:1.35rem 1.5rem}
+.brief dt{font-family:var(--mono);font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--accent);margin-bottom:0.5rem}
+.brief dd{font-size:0.9rem;color:var(--white-dim);line-height:1.7}
+@media(max-width:900px){.brief{grid-template-columns:1fr}.brief div{padding:1.1rem 1.25rem}}
 </style>
 <noscript><style>.fade-up{opacity:1 !important;transform:none !important}</style></noscript>
 </head>
@@ -131,23 +137,29 @@ body.nav-open nav{background:var(--navy)}
   <div class="hero-header fade-up">
     <span class="section-label">Personal Build · 2026</span>
     <h1 class="page-title">Golf Practice <em>Net</em></h1>
-    <p class="page-subtitle">10ft × 7.5ft × 3ft · PVC Frame · 3D-Printed ASA Joints · ~$50 Total Build Cost</p>
+    <p class="page-subtitle">10 × 7.5 × 3 ft · Modeled in SolidWorks · Built from Reclaimed PVC and Tarps · About $50</p>
     <div class="badges">
-      <span class="badge">CAD Design</span>
-      <span class="badge">3D Printing</span>
+      <span class="badge">SolidWorks</span>
+      <span class="badge">PVC Fabrication</span>
       <span class="badge">Structural Design</span>
       <span class="badge">Solo Project</span>
       <span class="badge badge-yellow">In Progress</span>
     </div>
   </div>
 
+  <dl class="brief fade-up">
+    <div><dt>Goal</dt><dd>Catch full-speed golf shots at home for much less than a commercial net.</dd></div>
+    <div><dt>What I did</dt><dd>Modeled a 10 × 7.5 × 3 ft frame in SolidWorks, with custom joints because standard PVC fittings don't come at the brace angle I needed. Built it from reclaimed PVC and layered construction tarps.</dd></div>
+    <div><dt>Status</dt><dd>Holding up to full swings, for about $50. Printing the custom joints in ASA is next.</dd></div>
+  </dl>
+
   <div class="proj-section fade-up">
     <span class="section-label">01 — Overview</span>
     <h2 class="section-title">Why Build It?</h2>
     <div class="body-text">
-      <p>Commercial golf practice nets are expensive and use generic hardware-store fittings that aren't optimized for the geometry of a practice net. This project is a ground-up design — every joint, connection point, and structural member was modeled in SolidWorks before any material was purchased, ensuring the frame handles repeated impact loading from full golf swings without racking or joint failure.</p>
+      <p>Commercial golf practice nets are expensive and use generic hardware-store fittings that aren't optimized for the geometry of a practice net. This one is a ground-up, modular design: I modeled every joint, connection point, and structural member in SolidWorks, around a golfer and a full swing, so the frame can take repeated hits without racking.</p>
       <p>The net is designed for use as part of a home golf simulator setup, with a <strong>10ft wide × 7.5ft tall face and 3ft depth</strong> to safely catch shots at full swing speed. The angled rear supports transfer impact loads efficiently to the base rather than relying purely on joint friction.</p>
-      <p>Through a combination of creative sourcing — repurposed construction netting, a free golf mat, and golf balls sourced through a Facebook Marketplace group — the <strong>total build cost came to approximately $50 USD</strong>, a fraction of what a comparable commercial setup would cost.</p>
+      <p>Through a combination of creative sourcing — reclaimed PVC and construction tarps, a free golf mat, and golf balls from a Facebook Marketplace group — the <strong>total build cost came to about $50</strong>, a fraction of what a comparable commercial setup would cost.</p>
     </div>
   </div>
 
@@ -155,13 +167,13 @@ body.nav-open nav{background:var(--navy)}
     <span class="section-label">02 — Design</span>
     <h2 class="section-title">Frame & Joints</h2>
     <div class="body-text">
-      <p>The frame uses <strong>1-1/4" Schedule 40 PVC pipe</strong> throughout, with the top rail carrying the most load. Standard PVC fittings don't come in the exact angles needed for a freestanding net with angled rear braces, so all structural joints were custom designed in SolidWorks and 3D-printed in <strong>ASA filament</strong> — chosen specifically for its UV and heat resistance over standard PLA or PETG, important for a fixture that may see outdoor or garage use.</p>
+      <p>The frame is modeled in <strong>1-1/4" Schedule 40 PVC pipe</strong> throughout, with the top rail carrying the most load. Standard PVC fittings don't come in the exact angles needed for a freestanding net with angled rear braces, so I designed custom joints in SolidWorks. Printing them is the next step, in <strong>ASA filament</strong>, chosen over standard PLA or PETG for its UV and heat resistance because the net may see outdoor or garage use.</p>
       <p>Two joint types were designed: a <strong>standard 3-way corner joint</strong> for the top and bottom frame corners, and a <strong>4-way joint with angled side port</strong> for the mid-frame nodes where the rear diagonal braces connect. The angled port geometry was modeled to match the exact brace angle needed to keep the net freestanding and stable under impact load.</p>
     </div>
     <div class="img-grid cols-3">
       <div>
-        <img src="images/golf-net-full-assembly-cad-model.jpg" alt="Full assembly CAD model">
-        <div class="img-caption">Full assembly — SolidWorks model</div>
+        <img src="images/golf-net-full-assembly-cad-model.jpg" alt="SolidWorks model of the net behind a hitting mat, with a block standing in for the golfer and a ring for the path of the swing">
+        <div class="img-caption">Net modeled around a golfer and swing</div>
       </div>
       <div>
         <img loading="lazy" decoding="async" src="images/golf-net-4-way-angled-joint-cad.jpg" alt="4-way angled joint CAD">
@@ -181,7 +193,7 @@ body.nav-open nav{background:var(--navy)}
       <div class="spec-card">
         <div class="spec-title">Frame</div>
         <ul class="spec-list">
-          <li>1-1/4" Schedule 40 PVC pipe</li>
+          <li>Reclaimed PVC pipe (1-1/4" Schedule 40 in the model)</li>
           <li>10ft wide × 7.5ft tall × 3ft deep</li>
           <li>Custom-cut lengths per SolidWorks BOM</li>
         </ul>
@@ -189,18 +201,26 @@ body.nav-open nav{background:var(--navy)}
       <div class="spec-card">
         <div class="spec-title">Joints</div>
         <ul class="spec-list">
-          <li>3D-printed ASA filament</li>
-          <li>UV and heat resistant</li>
           <li>3-way and 4-way custom geometries</li>
+          <li>Designed in SolidWorks, to be 3D-printed next</li>
+          <li>ASA filament for UV and heat resistance</li>
         </ul>
       </div>
       <div class="spec-card">
-        <div class="spec-title">Netting</div>
+        <div class="spec-title">Net</div>
         <ul class="spec-list">
-          <li>Dense construction scaffold netting</li>
-          <li>HDPE weave, UV stabilized</li>
-          <li>Near-zero visible mesh gaps</li>
-          <li>Already tested and holding up well</li>
+          <li>Layered construction tarps</li>
+          <li>Reclaimed</li>
+          <li>Holding up to full swings</li>
+        </ul>
+      </div>
+      <div class="spec-card">
+        <div class="spec-title">Cost &amp; Sourcing</div>
+        <ul class="spec-list">
+          <li>About $50 in total</li>
+          <li>PVC and tarps reclaimed</li>
+          <li>Golf mat sourced for free</li>
+          <li>Golf balls free via a Facebook Marketplace group</li>
         </ul>
       </div>
     </div>
@@ -208,32 +228,14 @@ body.nav-open nav{background:var(--navy)}
 
   <div class="proj-section fade-up">
     <span class="section-label">04 — Status</span>
-    <div class="spec-grid" style="margin-bottom:1.5rem">
-      <div class="spec-card">
-        <div class="spec-title">Total Build Cost</div>
-        <ul class="spec-list">
-          <li>~$50 USD total out of pocket</li>
-          <li>PVC pipe and hardware only</li>
-          <li>Joints 3D-printed at no cost</li>
-        </ul>
-      </div>
-      <div class="spec-card">
-        <div class="spec-title">Free Sourcing</div>
-        <ul class="spec-list">
-          <li>Golf mat — sourced for free</li>
-          <li>Golf balls — free via Facebook Marketplace group</li>
-          <li>Netting — repurposed from home construction</li>
-        </ul>
-      </div>
-    </div>
     <div class="future-box">
       <div class="future-box-title">Current Status — In Progress</div>
-      <div class="future-box-body">CAD design is complete for the full assembly and both joint types. The netting solution is already in use — dense construction scaffold netting repurposed from a home construction project has been tested and is holding up well under full swing impact. Golf mat and balls were sourced for free, bringing the total build cost to approximately $50 USD. Next steps are printing the joints, cutting PVC to the correct lengths, and assembling the frame. Final step will be integrating a launch monitor for a complete indoor simulator setup under a $1,000 budget.</div>
+      <div class="future-box-body">The net is built and holding up to full swings, for about $50. Printing the custom joints in ASA is next. The final step will be integrating a launch monitor for a complete indoor simulator setup under a $1,000 budget.</div>
     </div>
     <div class="cta-row">
       <a href="projects.html" class="btn-outline">← All Projects</a>
       <a href="index.html#contact" class="btn-primary">Get in Touch ↗</a>
-      <a href="fishing-rod-clip.html" class="btn-outline">Next: Magnetic Rod Clip →</a>
+      <a href="fishing-rod-clip.html" class="btn-outline">Next: Magnetic Fishing Rod Clip →</a>
     </div>
   </div>
 </div>
