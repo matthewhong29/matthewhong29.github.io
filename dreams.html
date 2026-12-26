@@ -424,7 +424,7 @@ body.nav-open nav{background:var(--navy)}
         <div class="gen-top"><span class="gen-ver">V3</span><span class="gen-status">In build</span></div>
         <span class="gen-when">Fall 2026 – now</span>
         <div class="gen-title">Built for the field</div>
-        <p>A ground-up redesign that fixes what V2 got wrong: two Raspberry Pi Pico 2 real-time controllers, CAN-bus motor control, a fused and current-monitored 10S power system with a fail-safe winch cut-off, and a new RS-485 sensor pod, with a fish-finder sonar for depth. Its goal is autonomous surface surveys of small bodies of water. <strong>I designed the structure inside its bridge</strong> (<a href="#structure">below ↓</a>).</p>
+        <p>A ground-up redesign that fixes what V2 got wrong: two Raspberry Pi Pico 2 real-time controllers, CAN-bus motor control, a fused and current-monitored 10S power system with a fail-safe winch cut-off, and a new RS-485 sensor pod, with a fish-finder sonar for depth. Its goal is autonomous surface surveys of small bodies of water. <strong>I designed the structure inside its bridge and the winch's mount</strong> (<a href="#structure">below ↓</a>).</p>
       </div>
     </div>
     <div class="v2-strip">
@@ -627,12 +627,16 @@ body.nav-open nav{background:var(--navy)}
     <span class="section-label">08 — V3 · In Build</span>
     <h2 class="section-title">From a one-semester build to a survey platform.</h2>
     <div class="section-intro">
-      <p>V1 proved the idea, and V2's bench tests showed what wouldn't survive the water. <strong>V3 is a ground-up redesign</strong>: a modular survey boat that labs, watershed groups and ports can send out to see what's in their water. Its first job is to drive itself around small bodies of water, sample at the surface and stream geo-tagged readings to a live map. It's being built by a team of five, PCBWay sponsors our circuit boards, and the project's <a href="https://ka1e27.github.io/dreams/" target="_blank" rel="noopener">official site ↗</a> posts a build log and <a href="https://ka1e27.github.io/dreams/updates.html" target="_blank" rel="noopener">weekly updates ↗</a>.</p>
+      <p>V1 proved the idea, and V2's bench tests showed what wouldn't survive the water. <strong>V3 is a ground-up redesign</strong>: a modular survey boat that labs, watershed groups and ports can send out to see what's in their water. Its first job is to drive itself around small bodies of water, sample at the surface and stream geo-tagged readings to a live map. After the first tests, a winch will lower its sensor pod to take readings at different depths. It's being built by a team of five, PCBWay sponsors our circuit boards, and the project's <a href="https://ka1e27.github.io/dreams/" target="_blank" rel="noopener">official site ↗</a> posts a build log and <a href="https://ka1e27.github.io/dreams/updates.html" target="_blank" rel="noopener">weekly&nbsp;updates&nbsp;↗</a>.</p>
     </div>
     <figure class="v3-figure">
-      <img src="images/dreams-v3-model.png" alt="The V3 SolidWorks model: two red hulls with white lids, joined by an arched bridge" width="1200" height="675" loading="lazy">
-      <figcaption>V3's SolidWorks model, which the project site shows in 3D</figcaption>
+      <img src="images/dreams-v3-model.png" alt="The V3 SolidWorks model from behind: two red hulls with white lids, joined by an arched bridge, with a belt drive and looped propeller on each stern" width="1374" height="773" loading="lazy">
+      <figcaption>V3 in SolidWorks, now with Kyle's drives on the sterns (render from the project site)</figcaption>
     </figure>
+    <div class="inline-links">
+      <a href="https://ka1e27.github.io/dreams/boat.html#explore" target="_blank" rel="noopener" class="btn-outline">Take V3 apart in 3D ↗</a>
+      <a href="https://ka1e27.github.io/dreams/#try" target="_blank" rel="noopener" class="btn-outline">Try a simulated pond survey ↗</a>
+    </div>
     <div class="tech-grid">
       <div class="tech-card">
         <div class="tech-card-title">My Work on V3</div>
@@ -652,7 +656,7 @@ body.nav-open nav{background:var(--navy)}
           <ul>
             <li>Twin-hull catamaran, 963 × 733 × 365&nbsp;mm overall: two 940&nbsp;mm hulls with their centers 500&nbsp;mm apart</li>
             <li>3D-printed PLA hulls sealed with epoxy, with removable lids on foam gaskets, and a printed bridge over two 6061-T6 aluminum trusses</li>
-            <li>A Raspberry Pi 5 mission computer and two Raspberry Pi Pico 2 real-time controllers on a custom 4-layer carrier board (rev F, 140 parts)</li>
+            <li>A Raspberry Pi 5 mission computer and two Raspberry Pi Pico 2 real-time controllers on a custom 4-layer carrier board (rev G, 139 parts)</li>
             <li>Two brushless motors on VESC controllers over CAN, each turning a 3D-printed toroidal (looped-blade) propeller through a 2:1 belt, on a fused, monitored 10S lithium-ion bus</li>
             <li>A tethered sensor pod (ESP32-S3) for pH, dissolved oxygen, TDS, turbidity and temperature, and a fish-finder sonar for depth</li>
             <li>u-blox M10 GPS and a BNO085 IMU for navigation, 4G telemetry to a live map, and a hand-held radio override</li>
@@ -673,14 +677,14 @@ body.nav-open nav{background:var(--navy)}
       </figure>
       <figure class="fig crop">
         <img src="images/dreams-v3-carrier-board.jpg" alt="3D render of the V3 carrier circuit board" width="900" height="675" loading="lazy">
-        <figcaption>Kyle's V3 carrier board, laid out in KiCad: 122.1 × 95.5&nbsp;mm, 4 layers, Pi 5 and two Pico 2s, CAN to the motor controllers, RS-485 to the pod</figcaption>
+        <figcaption>Kyle's V3 carrier board (rev G), laid out in KiCad: 122.1 × 95.5&nbsp;mm, 4 layers, Pi 5 and two Pico 2s, CAN to the motor controllers, RS-485 to the pod</figcaption>
       </figure>
     </div>
 
     <span class="sub-kicker">V3 milestones</span>
     <ol class="milestones">
-      <li><span class="ms-status done">Done</span><span class="ms-name">Electronics designed</span><span class="ms-desc">Carrier board (rev F), V3.1 starter board and sensor-pod board (rev B), laid out and checked</span></li>
-      <li><span class="ms-status active">In progress</span><span class="ms-name">Hull &amp; structure in CAD</span><span class="ms-desc">Hulls, bridge, trusses and joints, winch mount and drives</span></li>
+      <li><span class="ms-status done">Done</span><span class="ms-name">Electronics designed</span><span class="ms-desc">Carrier board (rev G), V3.1 starter board and sensor-pod board (rev C), laid out and checked</span></li>
+      <li><span class="ms-status active">In progress</span><span class="ms-name">Hull &amp; structure in CAD</span><span class="ms-desc">Bridge trusses, their joints and the winch mount designed; hulls, bridge and drives still in CAD</span></li>
       <li><span class="ms-status">Next</span><span class="ms-name">Build</span><span class="ms-desc">Fabricate the boards, cut the metal, print the hulls and assemble the electronics, pod and sonar</span></li>
       <li><span class="ms-status">Planned</span><span class="ms-name">Firmware</span><span class="ms-desc">Waypoint navigation, surface sampling and depth logging, streamed to the dashboard</span></li>
       <li><span class="ms-status">Planned</span><span class="ms-name">Field trials</span><span class="ms-desc">Surveys of small bodies of water, following the monitoring design developed with CRWA</span></li>
@@ -693,7 +697,7 @@ body.nav-open nav{background:var(--navy)}
     <span class="section-label">09 — V3 · My Structural Work</span>
     <h2 class="section-title">Holding two hulls together.</h2>
     <div class="section-intro">
-      <p>V3's bridge, the arch that joins the two hulls, is 3D printed, and printed plastic alone isn't stiff or strong enough to hold two hulls together in waves. In November and December 2026 I designed the metal structure inside it: <strong>two aluminum trusses</strong>, the <strong>bolted joints</strong> that tie them to the hulls, and the <strong>mount that carries the sensor winch</strong>. I checked every part with finite element analysis (FEA) against a safety factor of 3, meaning each part should take three times its worst expected load before the metal starts to bend for good.</p>
+      <p>V3's bridge, the arch that joins the two hulls, is 3D printed, and printed plastic alone isn't stiff or strong enough to hold two hulls together in waves. In November and December 2026 I designed the metal structure inside it: <strong>two aluminum trusses</strong>, the <strong>bolted joints</strong> that tie them to the hulls, and the <strong>mount that carries the sensor winch</strong>. I checked every part with finite element analysis (FEA) against a safety factor of 3, meaning each part should take three times its worst expected load before the metal starts to bend for good. On the project site you can <a href="https://ka1e27.github.io/dreams/boat.html#explore" target="_blank" rel="noopener">pull the bridge apart in 3D ↗</a> to see the trusses inside.</p>
     </div>
     <figure class="v3-figure">
       <img src="images/dreams-v3-truss-cutaway.jpg" alt="The V3 SolidWorks model with the middle of the printed bridge cut away to show the two aluminum trusses inside it" width="1400" height="664" loading="lazy">
@@ -757,7 +761,7 @@ body.nav-open nav{background:var(--navy)}
         <div><b>~7</b><span>Times the hardest possible snag</span></div>
       </div>
       <div class="work-body">
-        <p>The winch lowers the sensor pod into the water on a tether. The bridge's hollow inside is only about 49&nbsp;mm tall, too short for any drum, so the winch sits on top on a <strong>200 × 214&nbsp;mm plate of 1/4&nbsp;in aluminum</strong>, and its line drops through a 60&nbsp;mm hole halfway between the trusses, so each truss takes half the pull and the boat doesn't tip when the pod goes down.</p>
+        <p>The winch will lower the sensor pod on a tether so V3 can take readings at different depths; the first tests sample at the surface without it. The bridge's hollow inside is only about 49&nbsp;mm tall, too short for any drum, so the winch sits on top on a <strong>200 × 214&nbsp;mm plate of 1/4&nbsp;in aluminum</strong>, and its line drops through a 60&nbsp;mm hole halfway between the trusses, so each truss takes half the pull and the boat doesn't tip when the pod goes down.</p>
         <p>A printed bridge is the wrong place to hang a winch from: plastic slowly gives under a steady load, and bolts in it work loose. So <strong>the bridge carries none of the pull</strong>. The plate stands on four short aluminum tubes that pass through the bridge's top onto a small aluminum angle bolted to the middle of each truss, with a bolt down through each tube, so the load goes from the winch to the trusses entirely through metal. The tubes stand 1&nbsp;mm proud, so the plate never presses on the plastic. Under the plate, a printed PETG bellmouth keeps the line off sharp edges whatever angle it leaves at, and its bottom flare doubles as the <strong>pod's dock</strong>: the pod's nose slides in, centers itself and stops swinging.</p>
         <p>I checked every part with FEA at a <strong>1,000&nbsp;N pull</strong> (about 100&nbsp;kg) in five load cases, from the line leaving the middle or either end of the drum to the pod docking hard. That's more than twice the roughly 420&nbsp;N a snagged pod could pull before it dragged the hulls, with their 43&nbsp;kg of spare buoyancy, under; day to day the line carries about 50&nbsp;N. The analysis changed the design twice: my first version used 3/8&nbsp;in tubes, which reached 161&nbsp;MPa as the plate flexed and tipped their ends, and <strong>thick-walled 1/2&nbsp;in tubes halved that</strong>; and the line, leaving the end of the drum up to 26° off vertical, would have rubbed the plate, so I <strong>widened the hole from 52 to 60&nbsp;mm</strong>. Every part now has a safety factor of about 3 at the design pull, roughly seven times the hardest snag. The printed funnel's is about 7: I mapped the stress that would pull its printed layers apart, 2.9&nbsp;MPa at most against the roughly 20&nbsp;MPa they can take.</p>
       </div>
@@ -786,7 +790,7 @@ body.nav-open nav{background:var(--navy)}
     <span class="section-label">10 — Where It's Heading</span>
     <h2 class="section-title">Shaped by the people who sample water.</h2>
     <div class="section-intro">
-      <p>V3 is being designed around real field needs, and its goal is deliberately focused: drive itself around small bodies of water and collect data at the surface. Collecting physical samples comes later.</p>
+      <p>V3 is being designed around real field needs, and its first goal is deliberately focused: drive itself around small bodies of water and collect data at the surface. Readings at different depths come next, with the pod on its winch, and collecting physical samples comes later.</p>
     </div>
     <div class="partner-grid">
       <div class="partner-card">
@@ -815,7 +819,7 @@ body.nav-open nav{background:var(--navy)}
       <div class="future-box-body">
         The first data will be <strong>water temperature, depth and GPS location</strong>, from sensors factory-tested against national measurement standards (NIST-traceable). The team will test in the lab until the boat is ready, then on the water.
         <br><br>
-        Further out, a <strong>robotic arm on deck</strong> will work with the winch to bring back water and sediment samples, so nobody has to dive for them. Kyle is designing its joints around cycloidal gearboxes, and it builds on the Van Veen grab sediment sampler I designed for V1.
+        Further out, a <strong>robotic arm on deck</strong> will work with the winch to bring back water and sediment samples, so nobody has to dive for them. Kyle is designing its joints around cycloidal gearboxes, where 17 turns of the motor turn the arm once (<a href="https://ka1e27.github.io/dreams/boat.html#gearbox" target="_blank" rel="noopener">run one in your browser ↗</a>). It builds on the Van Veen grab sediment sampler I designed for V1.
         <br><br>
         To finish V3, the team is looking for funding, a mentor in marine robotics or water quality, and places to machine and fabricate parts; the <a href="https://ka1e27.github.io/dreams/partners.html" target="_blank" rel="noopener">partners page ↗</a> has the details.
       </div>
