@@ -337,8 +337,8 @@ body.nav-open nav{background:var(--navy)}
 
   <dl class="brief fade-up" style="margin-bottom:1.5rem">
     <div><dt>Goal</dt><dd>Build a small boat that can survey water quality on its own.</dd></div>
-    <div><dt>My part</dt><dd>Co-founder and mechanical &amp; structural <span style="white-space:nowrap">co-lead</span>. I built V1's 3D-printed, epoxy-sealed hulls and co-wrote its firmware. For V3 I designed the hull and bridge layout and the aluminum structure that goes inside the bridge. I also lead planning and outreach.</dd></div>
-    <div><dt>Status</dt><dd>V1 is built and water-tested. V3 is in development with a five-person team: its trusses are drawn for waterjet cutting, and the next step is cutting the metal.</dd></div>
+    <div><dt>My part</dt><dd>Co-founder and mechanical &amp; structural <span style="white-space:nowrap">co-lead</span>. I built V1's 3D-printed, epoxy-sealed hulls and co-wrote its firmware. For V3 I designed the hulls, the bridge layout, and the aluminum structure inside the bridge (trusses, bolted joints, and winch mount), and used AI to help refine the exact shapes. I also lead planning and outreach.</dd></div>
+    <div><dt>Status</dt><dd>V1 is built and water-tested: it navigated to GPS waypoints and lowered its winch on its own. V3 is in development with a five-person team: its trusses are drawn for waterjet cutting, and the next step is cutting the metal.</dd></div>
   </dl>
 
   <!-- FIELD TEST VIDEO -->
@@ -374,7 +374,7 @@ body.nav-open nav{background:var(--navy)}
     <div class="overview-grid">
       <div class="overview-body">
         <p>D.R.E.A.M.S. is an autonomous survey boat for collecting environmental data in small and degraded bodies of water. <strong>Kyle Tran</strong> and I, its two co-founders, conceived, designed, built and water-tested the first version within a single semester as a first-year engineering project at Northeastern University's London Scholar Program, then showed it at the inaugural <strong>Creators' Showcase</strong> at Northeastern University London. V2, a summer prototype whose hull and electronics Kyle built, followed. The team is now five: Nolan Ting and Caleb Kong, both mechanical engineering students, joined us in fall 2026, and Logan Chen runs our marketing. Together we're building V3, and PCBWay sponsors its circuit boards.</p>
-        <p>V1 navigated autonomously to GPS waypoints, lowered a sensor pod on a winch, took <strong>depth-profiled water readings</strong> every 1m as it descended, confirmed bottom contact with a spring-loaded mechanical switch, sampled, then raised the pod and moved to the next waypoint. All data was relayed to shore by radio and logged to CSV.</p>
+        <p>V1 was designed to navigate to GPS waypoints, lower a sensor pod on a winch, take <strong>depth-profiled water readings</strong> every 1m as it descended, confirm bottom contact with a spring-loaded mechanical switch, sample, then raise the pod and move to the next waypoint, relaying its data to shore by radio and logging it to CSV. In its water tests it <strong>navigated to GPS waypoints and lowered its winch on its own</strong>. The pod took readings in bench tests, but we never got it fully waterproof, so it didn't collect data on a real mission.</p>
         <p>I built V1's hull and co-led its mechanical and structural design. Every component, from the 3D-printed hull sections and motor housings to the structural reinforcement plates, sensor pod enclosure and propulsion mounts, was <strong>designed in CAD and fabricated in-house</strong> in the program's makerspace, and the entire system was built and tested within a £100 budget. On V3 I designed the twin 940&nbsp;mm hulls, the bridge layout and the <strong>aluminum structure inside the printed bridge</strong>: the trusses, their bolted joints and the winch mount (<a href="#structure">see it below ↓</a>).</p>
       </div>
       <div class="overview-meta">
@@ -424,7 +424,7 @@ body.nav-open nav{background:var(--navy)}
         <div class="gen-top"><span class="gen-ver">V1</span><span class="gen-status done">Complete</span></div>
         <span class="gen-when">Spring 2026 · London</span>
         <div class="gen-title">Proof of concept</div>
-        <p>Built in one semester on £100: a 3D-printed, epoxy-sealed catamaran with three Raspberry Pi Pico (RP2040) boards on the boat, the sensor pod and the shore station. At St Katharine Docks it navigated to GPS waypoints on its own, held a 433&nbsp;MHz radio link of about 1&nbsp;km, and winched its pod down to sample temperature, conductivity and light at the bottom. <strong>I built its hull</strong>; Kyle built the bridge, propulsion and winch.</p>
+        <p>Built in one semester on £100: a 3D-printed, epoxy-sealed catamaran with three Raspberry Pi Pico (RP2040) boards on the boat, the sensor pod and the shore station. At St Katharine Docks it navigated to GPS waypoints and lowered its winch on its own. Its sensor pod took readings in bench tests but was never fully waterproof, so it didn't collect data on a real mission. <strong>I built its hull</strong>; Kyle built the bridge, propulsion and winch.</p>
       </div>
       <div class="gen-card">
         <div class="gen-top"><span class="gen-ver">V2</span><span class="gen-status">Prototype</span></div>
@@ -464,7 +464,7 @@ body.nav-open nav{background:var(--navy)}
             <li>Acrylic and 3D-printed structural members</li>
             <li>Custom motor housings for spray protection</li>
             <li>Hull panels painted and sealed for waterproofing</li>
-            <li>Bilateral tolerances on 3D-printed parts for reliable fit</li>
+            <li>Tolerances on the 3D-printed parts set so they fit together reliably</li>
             <li>Van Veen grab sediment sampler modeled in SolidWorks, delivered with a full engineering drawing package and BOM</li>
           </ul>
         </div>
@@ -497,7 +497,7 @@ body.nav-open nav{background:var(--navy)}
       <div class="tech-card">
         <div class="tech-card-title">Sensor Suite</div>
         <div class="tech-card-body">
-          <p>A <strong>custom waterproof sensor pod</strong> was designed and fabricated to deploy instruments at variable depths. The pod communicates via UART with a diode-OR multiplexed line shared with the GPS, using message prefixes to differentiate data streams. An onboard DHT11 captures atmospheric conditions on deck.</p>
+          <p>A <strong>custom sensor pod</strong> was designed and fabricated to deploy instruments at variable depths. It took readings in bench tests but was never fully waterproof, so it didn't collect data on a real mission. The pod communicates via UART with a diode-OR multiplexed line shared with the GPS, using message prefixes to differentiate data streams. An onboard DHT11 captures atmospheric conditions on deck.</p>
           <ul>
             <li>Water temp (NTC thermistor, Steinhart-Hart equation)</li>
             <li>Salinity via DIY EC probe — AC-driven graphite/stainless electrodes to prevent electrolysis</li>
@@ -628,7 +628,8 @@ body.nav-open nav{background:var(--navy)}
     <span class="section-label">07 — V1 Outcome</span>
     <h2 class="section-title">Results & What Came Next</h2>
     <div class="outcome-body">
-      <p>The vessel was <strong>successfully water-tested at St Katharine Docks, London</strong> — a marina adjacent to campus — following a formal access request process negotiated directly with dock management. In its test it navigated to GPS waypoints on its own, held a radio link of about 1&nbsp;km to shore, and its pod sampled temperature, conductivity and light at the bottom: the autonomous navigation, wireless communication, and sensor systems all performed as designed.</p>
+      <p>The vessel was <strong>successfully water-tested at St Katharine Docks, London</strong> — a marina adjacent to campus — following a formal access request process negotiated directly with dock management. Once we placed it in the water and sent a mission, the boat <strong>navigated to GPS waypoints and lowered its winch on its own</strong>, with manual controls ready as a backup.</p>
+      <p><strong>What didn't work:</strong> the sensor pod took readings in bench tests, but we never got it fully waterproof, so it didn't collect data on a real mission.</p>
       <p>We then showed V1 at the <strong>inaugural Creators' Showcase at Northeastern University London</strong>. It wouldn't have made it onto the water without Omar, the university's lab technician, who helped us build it; we put his name on the hull to say thanks.</p>
       <p>The project demonstrated that a capable, multi-system autonomous marine platform can be engineered and deployed by a two-person first-year team within a single semester, on a constrained budget, using only makerspace resources. Bench tests of V2 then showed what wouldn't survive the water, which is why V3 is a ground-up redesign.</p>
     </div>
@@ -709,7 +710,7 @@ body.nav-open nav{background:var(--navy)}
     <span class="section-label">09 — V3 · My Structural Work</span>
     <h2 class="section-title">Holding two hulls together.</h2>
     <div class="section-intro">
-      <p>V3's bridge, the arch that joins the two hulls, is 3D printed, and printed plastic alone isn't stiff or strong enough to hold two hulls together in waves. In November and December 2026 I designed the metal structure inside it: <strong>two aluminum trusses</strong>, the <strong>bolted joints</strong> that tie them to the hulls, and the <strong>mount that carries the sensor winch</strong>. Every part was checked with finite element analysis (FEA) against a safety factor of 3, meaning each part should take three times its worst expected load before the metal starts to bend for good. On the project site you can <a href="https://ka1e27.github.io/dreams/boat.html#explore" target="_blank" rel="noopener">pull the bridge apart in 3D ↗</a> to see the trusses inside.</p>
+      <p>V3's bridge, the arch that joins the two hulls, is 3D printed, and printed plastic alone isn't stiff or strong enough to hold two hulls together in waves. In November and December 2026 I designed the metal structure inside it: <strong>two aluminum trusses</strong>, the <strong>bolted joints</strong> that tie them to the hulls, and the <strong>mount that carries the sensor winch</strong>. I used AI to help refine the exact shapes, and every part was checked with finite element analysis (FEA) against a safety factor of 3, meaning each part should take three times its worst expected load before the metal starts to bend for good. On the project site you can <a href="https://ka1e27.github.io/dreams/boat.html#explore" target="_blank" rel="noopener">pull the bridge apart in 3D ↗</a> to see the trusses inside.</p>
     </div>
     <figure class="v3-figure">
       <img src="images/dreams-v3-truss-cutaway.jpg" alt="The V3 SolidWorks model with the middle of the printed bridge cut away to show the two aluminum trusses inside it" width="1400" height="664" loading="lazy">
