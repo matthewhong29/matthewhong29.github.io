@@ -541,8 +541,8 @@
   .exp-list { display: flex; flex-direction: column; gap: 0; }
   .exp-item {
     display: grid;
-    grid-template-columns: 180px 1fr;
-    gap: 3rem;
+    grid-template-columns: 200px 1fr;
+    gap: 1.75rem;
     padding: 2.5rem 0;
     border-bottom: 1px solid var(--border);
   }
@@ -974,9 +974,9 @@ body.nav-open nav{background:var(--navy)}
             <h3 class="project-title">D.R.E.A.M.S.</h3>
             <div class="project-role">Co-Founder · Mechanical &amp; Structural <span style="white-space:nowrap">Co-Lead</span></div>
             <p class="project-desc">
-              An autonomous catamaran that surveys water quality, now in its third version. Kyle Tran and I built V1 in
-              one semester on a £100 budget: at St Katharine Docks, London, it navigated to GPS waypoints on its own,
-              lowered a sensor pod by winch, and radioed the data to shore. I built its hulls, co-led the mechanical
+              An autonomous catamaran designed to survey water quality, now in its third version. Kyle Tran and I built
+              V1 in one semester on a £100 budget: in water tests at St Katharine Docks, London, it navigated to GPS
+              waypoints and lowered its winch on its own. I built its hulls, co-led the mechanical
               and structural design in SolidWorks, and co-wrote the MicroPython firmware. V3 is now in development with
               a five-person team. For it I designed the twin 940&nbsp;mm hulls, the bridge layout, and the aluminum
               structure inside the bridge: two 6061-T6 trusses, each 31% lighter than solid plate, with bolted joints
@@ -1017,7 +1017,7 @@ body.nav-open nav{background:var(--navy)}
           <div>
             <div class="project-meta">
               <span class="project-year">2026</span>
-              <span class="project-status status-complete">Trial Version Live</span>
+              <span class="project-status status-complete">In Use</span>
             </div>
             <h3 class="project-title">Accelerometer Tracking System</h3>
             <div class="project-role">Sole Developer · Quanta Labs Internship</div>
@@ -1025,8 +1025,8 @@ body.nav-open nav{background:var(--navy)}
               Quanta Labs signed out its 125+ accelerometers by hand, so it was hard to see which were available or due
               for calibration. I pitched the idea, got a budget, and built a Flask/SQLite web app with PIN sign-in,
               group checkout and return, calibration alerts, and full audit history. It imports the lab's Excel list
-              daily and blocks out-of-calibration sensors. It's deployed in the lab as a working trial version; a
-              locking cabinet with RFID access is the planned next stage.
+              daily and blocks out-of-calibration sensors. It's still in use by about 12 people, including the lab's
+              test engineers and project managers. A locking cabinet with RFID access is the planned next stage.
             </p>
           </div>
           <div class="project-tags">
@@ -1097,15 +1097,15 @@ body.nav-open nav{background:var(--navy)}
             <div class="project-role">Designer & Builder · Solo Project</div>
             <p class="project-desc">
               A modular net for catching full-speed golf shots at home for much less than a commercial one. I modeled
-              the 10 × 7.5 × 3 ft frame in SolidWorks, with custom joints because standard PVC fittings don't come at
-              the brace angle I needed, and built it from reclaimed PVC and layered construction tarps. It's holding up
-              to full swings, for about $50. Printing the custom joints in ASA is next.
+              the 10&nbsp;×&nbsp;7.5&nbsp;×&nbsp;3&nbsp;ft PVC frame in SolidWorks, with custom joints because standard fittings don't come at
+              the brace angle I needed. The net is layered construction tarps, and it already holds up to full swings.
+              Printing the joints in ASA and putting up the frame come next.
             </p>
           </div>
           <div class="project-tags">
             <span class="project-tag">SolidWorks</span>
-            <span class="project-tag">PVC Fabrication</span>
             <span class="project-tag">Structural Design</span>
+            <span class="project-tag">Design for 3D Printing</span>
           </div>
           <div style="margin-top:1.5rem">
             <a href="golf-net.html" class="btn-primary" style="font-size:0.78rem;padding:0.65rem 1.5rem;">View Full Project →</a>
@@ -1127,20 +1127,20 @@ body.nav-open nav{background:var(--navy)}
           <div>
             <div class="project-meta">
               <span class="project-year">2026</span>
-              <span class="project-status status-ongoing">In Progress</span>
+              <span class="project-status status-ongoing">Design Complete</span>
             </div>
             <h3 class="project-title">Magnetic Fishing Rod Clip</h3>
-            <div class="project-role">Designer & Builder · Solo Project</div>
+            <div class="project-role">Designer · Solo Project</div>
             <p class="project-desc">
               A two-part magnetic quick release that holds a fly rod on a fishing vest between casts. The vest side
               carries the pull through a ribbed gusset, and the rod side snaps on with four curved spring fingers. Each
-              half has two N52 magnets, spaced apart so the rod resists twisting. Both parts are designed; testing the
-              holding force and release under load is next.
+              half has two N52 magnets, spaced apart so the rod resists twisting. The design is finished; printing it
+              and testing the hold and release under load come next.
             </p>
           </div>
           <div class="project-tags">
             <span class="project-tag">SolidWorks</span>
-            <span class="project-tag">3D Printing (ASA)</span>
+            <span class="project-tag">Design for 3D Printing</span>
             <span class="project-tag">Magnet Engineering</span>
             <span class="project-tag">Hardware Design</span>
           </div>
@@ -1202,12 +1202,12 @@ body.nav-open nav{background:var(--navy)}
       <div class="exp-date">May 2026 – August 2026</div>
       <div class="exp-content">
         <div class="exp-title">Intern — Shock and Vibration Team</div>
-        <div class="exp-company">Quanta Labs · Santa Clara, CA</div>
+        <div class="exp-company">Quanta Labs (ISO/IEC 17025 accredited test lab) · Santa Clara, CA</div>
         <ul class="exp-bullets">
-          <li>Conducted <strong>75+ sine sweep, sine dwell, random, and shock tests</strong>, from setup and mounting through data monitoring, at levels up to about 45 g random and 50 g shock on space hardware</li>
-          <li>Identified problems with test fixtures and procedures and proposed fixes that the team adopted</li>
-          <li>Pitched and developed a <strong>Flask/SQLite web application</strong> to manage 125+ accelerometers, replacing manual tracking with PIN-based checkout, calibration-due alerts, and full audit history</li>
-          <li>Designed and built a <strong>custom 3D test fixture</strong> for a customer's high-precision units</li>
+          <li>Conducted <strong>75+ sine sweep, sine dwell, random, and shock tests</strong>, from setup and mounting through data monitoring, many to industry standards and some at the shakers' maximum output</li>
+          <li><strong>Traced screws loosening during vibration</strong> to heads that hit the fixture plate instead of clamping the part, and fixed it by chamfering the plate deeper for full contact</li>
+          <li>Diagnosed why a customer's fixture wouldn't fit together and recommended changes they made for future tests</li>
+          <li>Pitched and developed a <strong>Flask/SQLite web app</strong> that about 12 engineers and project managers use to track 125+ accelerometers, with PIN-based checkout, calibration-due alerts, and full audit history</li>
           <li>Interfaced directly with aerospace, defense, and industrial clients to support project deliverables</li>
         </ul>
         <div style="margin-top:1rem">
@@ -1217,7 +1217,7 @@ body.nav-open nav{background:var(--navy)}
     </div>
 
     <div class="exp-item fade-up" style="transition-delay:0.05s">
-      <div class="exp-date">June 2023 – Aug 2023</div>
+      <div class="exp-date">June 2023 – August 2023</div>
       <div class="exp-content">
         <div class="exp-title">Intern — Shock and Vibration Team</div>
         <div class="exp-company">Quanta Labs · Santa Clara, CA</div>
@@ -1241,7 +1241,7 @@ body.nav-open nav{background:var(--navy)}
     </div>
 
     <div class="exp-item fade-up" style="transition-delay:0.1s">
-      <div class="exp-date">Aug 2025 – Apr 2026</div>
+      <div class="exp-date">August 2025 – April 2026</div>
       <div class="exp-content">
         <div class="exp-title">London Scholar Program</div>
         <div class="exp-company">Northeastern University · London, UK</div>
@@ -1254,7 +1254,7 @@ body.nav-open nav{background:var(--navy)}
     </div>
 
     <div class="exp-item fade-up" style="transition-delay:0.2s">
-      <div class="exp-date">June 2024 – Aug 2024</div>
+      <div class="exp-date">June 2024 – August 2024</div>
       <div class="exp-content">
         <div class="exp-title">Student Teacher</div>
         <div class="exp-company">ICode · Palo Alto, CA</div>
@@ -1266,7 +1266,7 @@ body.nav-open nav{background:var(--navy)}
     </div>
 
     <div class="exp-item fade-up" style="transition-delay:0.25s">
-      <div class="exp-date">June 2024 – Aug 2024</div>
+      <div class="exp-date">June 2024 – August 2024</div>
       <div class="exp-content">
         <div class="exp-title">TA / Intern</div>
         <div class="exp-company">Boys &amp; Girls Club of the Peninsula · San Mateo, CA</div>
@@ -1309,8 +1309,9 @@ body.nav-open nav{background:var(--navy)}
         <li><strong>Cornerstone of Engineering 1 &amp; 2</strong> Team design-and-build projects, including V1 of D.R.E.A.M.S.</li>
         <li><strong>Probability &amp; Statistics</strong> Distributions, maximum likelihood, confidence intervals, and hypothesis testing</li>
         <li><strong>Differential Equations &amp; Linear Algebra</strong></li>
-        <li><strong>Calculus III</strong></li>
-        <li><strong>Physics II &amp; Lab</strong> Electricity and magnetism</li>
+        <li><strong>Calculus II &amp; III</strong></li>
+        <li><strong>Physics II &amp; Lab</strong></li>
+        <li><strong>General Chemistry</strong></li>
       </ul>
     </div>
     <div class="course-group fade-up" style="transition-delay:0.1s">
@@ -1336,9 +1337,7 @@ body.nav-open nav{background:var(--navy)}
       <ul class="skill-list">
         <li>SolidWorks</li>
         <li>AutoCAD</li>
-        <li>Engineering drawings</li>
-        <li>Bills of materials</li>
-        <li>Tolerancing</li>
+        <li>Design for 3D printing</li>
       </ul>
     </div>
     <div class="skill-group fade-up" style="transition-delay:0.05s">
