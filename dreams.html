@@ -331,13 +331,13 @@ body.nav-open nav{background:var(--navy)}
   <div class="stats-bar fade-up">
     <div class="stat-cell"><span class="num">£100</span><span class="lbl">V1 Budget</span></div>
     <div class="stat-cell"><span class="num">1</span><span class="lbl">Semester to Build V1</span></div>
-    <div class="stat-cell"><span class="num">1km</span><span class="lbl">Wireless Range</span></div>
+    <div class="stat-cell"><span class="num">31%</span><span class="lbl">Lighter V3 Trusses</span></div>
     <div class="stat-cell"><span class="num">3</span><span class="lbl">Generations</span></div>
   </div>
 
   <dl class="brief fade-up" style="margin-bottom:1.5rem">
     <div><dt>Goal</dt><dd>Build a small boat that can survey water quality on its own.</dd></div>
-    <div><dt>My part</dt><dd>Co-founder and mechanical &amp; structural <span style="white-space:nowrap">co-lead</span>. I built V1's 3D-printed, epoxy-sealed hulls and co-wrote its firmware. For V3 I designed the hulls, the bridge layout, and the aluminum structure inside the bridge (trusses, bolted joints, and winch mount), and used AI to help refine the exact shapes. I also lead planning and outreach.</dd></div>
+    <div><dt>My part</dt><dd>Co-founder and mechanical &amp; structural <span style="white-space:nowrap">co-lead</span>. I built V1's 3D-printed, epoxy-sealed hulls and co-wrote its firmware. For V3 I designed the hulls, the bridge layout, and the aluminum structure inside the bridge (trusses, bolted joints, and winch mount), and used AI (Claude) to run the FEA and refine the truss shapes. I also lead planning and outreach.</dd></div>
     <div><dt>Status</dt><dd>V1 is built and water-tested: it navigated to GPS waypoints and lowered its winch on its own. V3 is in development with a five-person team: its trusses are drawn for waterjet cutting, and the next step is cutting the metal.</dd></div>
   </dl>
 
@@ -404,9 +404,8 @@ body.nav-open nav{background:var(--navy)}
           <div class="meta-card-title">V1 Key Specs</div>
           <ul class="meta-list">
             <li>~0.3m × 0.3m catamaran hull</li>
-            <li>Under 2.5kg total weight</li>
             <li>3× Raspberry Pi Pico MCUs</li>
-            <li>HC-12 433MHz, 1000m verified range</li>
+            <li>HC-12 433MHz radio</li>
             <li>4S LiPo power system</li>
             <li>NEO-6M GPS, QMC5883P compass</li>
           </ul>
@@ -465,7 +464,6 @@ body.nav-open nav{background:var(--navy)}
             <li>Custom motor housings for spray protection</li>
             <li>Hull panels painted and sealed for waterproofing</li>
             <li>Tolerances on the 3D-printed parts set so they fit together reliably</li>
-            <li>Van Veen grab sediment sampler modeled in SolidWorks, delivered with a full engineering drawing package and BOM</li>
           </ul>
         </div>
       </div>
@@ -484,10 +482,10 @@ body.nav-open nav{background:var(--navy)}
       <div class="tech-card">
         <div class="tech-card-title">Electronics & Computing</div>
         <div class="tech-card-body">
-          <p>Three Raspberry Pi Picos running MicroPython with uasyncio manage the full system — the Boat Pico handles propulsion, GPS waypoint navigation (NEO-6M, haversine), compass (QMC5883P), winch control, and RC override. The Pod Pico runs the underwater sensor suite. The Shore Pico serves as the operator station, logging three CSVs and issuing commands. All communicate via <strong>HC-12 433MHz radio verified at 1,000 meters</strong>. Kyle and I wrote the firmware together (<a href="https://github.com/ka1e27/D.R.E.A.M.S-V1" target="_blank" rel="noopener" style="color:var(--accent)">source on GitHub ↗</a>).</p>
+          <p>Three Raspberry Pi Picos running MicroPython with uasyncio manage the full system — the Boat Pico handles propulsion, GPS waypoint navigation (NEO-6M, haversine), compass (QMC5883P), winch control, and RC override. The Pod Pico runs the underwater sensor suite. The Shore Pico serves as the operator station, logging three CSVs and issuing commands. All communicate via <strong>HC-12 433MHz radio</strong>. Kyle and I wrote the firmware together (<a href="https://github.com/ka1e27/D.R.E.A.M.S-V1" target="_blank" rel="noopener" style="color:var(--accent)">source on GitHub ↗</a>).</p>
           <ul>
             <li>3× Raspberry Pi Pico MCUs (boat, sensor pod, shore)</li>
-            <li>HC-12 433MHz bidirectional radio, 1km verified range</li>
+            <li>HC-12 433MHz bidirectional radio</li>
             <li>XOR-checksummed framed radio protocol</li>
             <li>3 structured CSV logs: survey, depth profiles, errors</li>
             <li>Autonomous waypoint navigation via haversine formula</li>
@@ -710,7 +708,7 @@ body.nav-open nav{background:var(--navy)}
     <span class="section-label">09 — V3 · My Structural Work</span>
     <h2 class="section-title">Holding two hulls together.</h2>
     <div class="section-intro">
-      <p>V3's bridge, the arch that joins the two hulls, is 3D printed, and printed plastic alone isn't stiff or strong enough to hold two hulls together in waves. In November and December 2026 I designed the metal structure inside it: <strong>two aluminum trusses</strong>, the <strong>bolted joints</strong> that tie them to the hulls, and the <strong>mount that carries the sensor winch</strong>. I used AI to help refine the exact shapes, and every part was checked with finite element analysis (FEA) against a safety factor of 3, meaning each part should take three times its worst expected load before the metal starts to bend for good. On the project site you can <a href="https://ka1e27.github.io/dreams/boat.html#explore" target="_blank" rel="noopener">pull the bridge apart in 3D ↗</a> to see the trusses inside.</p>
+      <p>V3's bridge, the arch that joins the two hulls, is 3D printed, and printed plastic alone isn't stiff or strong enough to hold two hulls together in waves. In November and December 2026 I designed the metal structure inside it: <strong>two aluminum trusses</strong>, the <strong>bolted joints</strong> that tie them to the hulls, and the <strong>mount that carries the sensor winch</strong>. I used <strong>AI (Claude) to run the finite element analysis (FEA) and refine the truss shapes</strong>. Every part was checked against a safety factor of 3, meaning each part should take three times its worst expected load before the metal starts to bend for good. On the project site you can <a href="https://ka1e27.github.io/dreams/boat.html#explore" target="_blank" rel="noopener">pull the bridge apart in 3D ↗</a> to see the trusses inside.</p>
     </div>
     <figure class="v3-figure">
       <img src="images/dreams-v3-truss-cutaway.jpg" alt="The V3 SolidWorks model with the middle of the printed bridge cut away to show the two aluminum trusses inside it" width="1400" height="664" loading="lazy">
@@ -728,7 +726,7 @@ body.nav-open nav{background:var(--navy)}
       </div>
       <div class="work-body">
         <p>Each truss is a curved plate of <strong>1/4&nbsp;in (6.35&nbsp;mm) 6061-T6 aluminum</strong>, 45&nbsp;mm deep, running through the bridge from one hull to the other, one near the front of the bridge and one near the back. I designed them for the loads a catamaran's bridge sees: <strong>twisting</strong> when one hull meets a wave before the other (about 270&nbsp;N up at one foot and down at the other, per truss), the hulls <strong>spreading apart or folding in</strong> (100&nbsp;N per hull at each truss, about twice what a steep 20&nbsp;cm wake can do), and people <strong>lifting the boat</strong> by one hull or by the bridge.</p>
-        <p>The pattern comes from a <strong>topology optimization</strong> instead of a guess: given the truss's outline and loads, the computer removed material wherever it was doing little work until only 40% of the plate was left. It kept both edges solid and filled the middle with diagonals at about 45°, a Warren truss, which carries the shear from a wave coming from either side in tension or compression. I turned that into a shape a waterjet can cut: ten 12&nbsp;mm diagonals between 6&nbsp;mm edges, every inside corner rounded because cracks start at sharp corners, solid legs and feet where it bolts down, and three 18&nbsp;mm holes in each curved end, where the metal carries the least.</p>
+        <p>The pattern comes from a <strong>topology optimization</strong> instead of a guess: given the truss's outline and loads, the computer removed material wherever it was doing little work until only 40% of the plate was left. It kept both edges solid and filled the middle with diagonals at about 45°, a Warren truss, which carries the shear from a wave coming from either side in tension or compression. That became a shape a waterjet can cut: ten 12&nbsp;mm diagonals between 6&nbsp;mm edges, every inside corner rounded because cracks start at sharp corners, solid legs and feet where it bolts down, and three 18&nbsp;mm holes in each curved end, where the metal carries the least.</p>
         <p>FEA of the final shape, bolt holes included, across five load cases put the <strong>highest stress at 66&nbsp;MPa</strong>, next to a bolt hole: about a quarter of the 276&nbsp;MPa at which this aluminum yields, so a safety factor of about 4 against a target of 3. Each truss weighs about <strong>310&nbsp;g, 31% less than a solid plate</strong> (449&nbsp;g).</p>
       </div>
       <div class="fig-grid">
@@ -832,7 +830,7 @@ body.nav-open nav{background:var(--navy)}
       <div class="future-box-body">
         The first data will be <strong>water temperature, depth and GPS location</strong>, from sensors factory-tested against national measurement standards (NIST-traceable). The team will test in the lab until the boat is ready, then on the water.
         <br><br>
-        Further out, a <strong>robotic arm on deck</strong> will work with the winch to bring back water and sediment samples, so nobody has to dive for them. Kyle is designing its joints around cycloidal gearboxes, where 17 turns of the motor turn the arm once (<a href="https://ka1e27.github.io/dreams/boat.html#gearbox" target="_blank" rel="noopener">run one in your browser ↗</a>). It builds on the Van Veen grab sediment sampler I designed for V1.
+        Further out, a <strong>robotic arm on deck</strong> will work with the winch to bring back water and sediment samples, so nobody has to dive for them. Kyle is designing its joints around cycloidal gearboxes, where 17 turns of the motor turn the arm once (<a href="https://ka1e27.github.io/dreams/boat.html#gearbox" target="_blank" rel="noopener">run one in your browser ↗</a>).
         <br><br>
         To finish V3, the team is looking for funding, a mentor in marine robotics or water quality, and places to machine and fabricate parts; the <a href="https://ka1e27.github.io/dreams/partners.html" target="_blank" rel="noopener">partners page ↗</a> has the details.
       </div>
